@@ -1,0 +1,12 @@
+{
+  "published": false,
+  "status": "PENDIENTE_APROBACION",
+  "variante_a": {
+    "cta": "Revisar",
+    "title": "Borrador A"
+  },
+  "variante_b": {
+    "cta": "Más información",
+    "title": "Borrador B"
+  }
+}

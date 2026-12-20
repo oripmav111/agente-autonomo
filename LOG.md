@@ -3,3 +3,16 @@
 - 2026-12-20T19:54:23+00:00: Core: ningún proveedor gratuito de modelos está habilitado.
 - 2026-12-20T19:54:23+00:00: Core notificación: Falta la variable de entorno RESEND_API_KEY.
 - 2026-12-20T20:54:36+00:00: Notificación weekly bloqueada: Falta la variable de entorno RESEND_API_KEY.
+- 2026-12-20T23:18:53+00:00: Foros: 20 observaciones publicas; 2 error(es).
+- 2026-12-20T23:18:53+00:00: Scoring: 0 oportunidad(es) puntuadas; 81 requieren estimaciones humanas.
+- 2026-12-20T23:18:53+00:00: SEO: sitio estático local actualizado; no publicado.
+- 2026-12-20T23:18:53+00:00: Tráfico: 10 borradores locales; publicación deshabilitada.
+- 2026-12-20T23:18:53+00:00: Leads: 20 borradores locales; ninguna propuesta enviada.
+- 2026-12-20T23:18:53+00:00: Conversión propia: cycle; sin analítica externa.
+- 2026-12-20T23:18:53+00:00: A/B: variantes locales creadas; ninguna publicación.
+- 2026-12-20T23:18:53+00:00: Cobro: activación bloqueada; no existe proveedor ni enlace.
+- 2026-12-20T23:18:53+00:00: Ingresos: 0.00 USD verificados.
+- 2026-12-20T23:18:53+00:00: Tesorería: propuesta $0; ningún gasto ni proveedor pago.
+- 2026-12-20T23:18:53+00:00: Stripe: configuración preparada sin claves ni cobro automático.
+- 2026-12-20T23:18:53+00:00: Core: ningún proveedor gratuito de modelos está habilitado.
+- 2026-12-20T23:18:53+00:00: Core notificación: Falta la variable de entorno RESEND_API_KEY.

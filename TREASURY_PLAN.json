@@ -1,0 +1,11 @@
+{
+  "proposals": [
+    {
+      "approved": false,
+      "cost_usd": 0.0,
+      "description": "Continuar en herramientas gratuitas sin compras.",
+      "id": "upgrade-zero-cost"
+    }
+  ],
+  "verified_usd": 0.0
+}
