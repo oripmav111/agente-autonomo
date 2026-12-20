@@ -25,3 +25,4 @@
 - La Fase 2 integra memoria, feeds públicos y resúmenes dentro del ciclo; el scanner de foros solo consulta RSS allowlisted y no realiza interacciones ni scraping.
 - El empaquetado de productos crea archivos ZIP locales con borradores y manifiesto; no publica, vende ni cobra.
 - La Fase 3 genera sitio, borradores de tráfico/leads, analítica propia, variantes A/B, bloqueo de cobro, tesorería y decisiones EV sin publicar, gastar ni activar proveedores.
+- Stripe no se activa por una clave ni por texto en Issues: el Payment Link debe venir de OBJETIVO.md y Checkout requiere STRIPE_CHECKOUT_APPROVED=true además de secretos configurados por el dueño.

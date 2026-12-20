@@ -35,6 +35,7 @@ from scripts import (
     product_packager,
     seo_traffic_engine,
     strategy_scorer,
+    stripe_integration,
     traffic_distributor,
     treasury_agent,
 )
@@ -67,6 +68,7 @@ STATE_FILES = (
     "INCOME_ACTIVATION.json",
     "TREASURY_PLAN.json",
     "CONVERSION_EVENTS.json",
+    "OFERTAS_COBRO.json",
     "STRATEGY_STATE.json",
     "TAREAS.md",
 )
@@ -304,6 +306,7 @@ def run_cycle(*, dry_run: bool = False, skip_notification: bool = False) -> dict
                 "income activation check",
                 "verified income summary",
                 "treasury proposal",
+                "Stripe payment setup",
                 "optional local simulation",
                 "one draft",
                 "memory summary",
@@ -356,6 +359,7 @@ def run_cycle(*, dry_run: bool = False, skip_notification: bool = False) -> dict
         ("income_activation", lambda: income_activator.status()),
         ("income", lambda: ingresos.summary()),
         ("treasury", lambda: treasury_agent.plan()),
+        ("stripe", lambda: stripe_integration.prepare()),
     )
     for name, operation in phase3_steps:
         try:

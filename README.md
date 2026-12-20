@@ -26,6 +26,10 @@ habilites:
 - `HF_TOKEN`: solo usar con `HF_FREE_TIER_CONFIRMED=true` después de que el
   dueño compruebe una cuota gratuita efectiva. La documentación actual indica
   que las cuentas Free no reciben créditos de inferencia; déjalo sin configurar.
+- `STRIPE_SECRET_KEY`: opcional y solo para Checkout opt-in; rota antes de usar
+  una clave expuesta. No pegarla en código, chat, logs o Issues.
+- `STRIPE_PRICE_ID`: opcional; identifica el precio de Stripe.
+- `STRIPE_WEBHOOK_SECRET`: opcional para verificar webhooks.
 
 **Variables**
 
@@ -117,6 +121,7 @@ python3 scripts/persuasion_agent.py --text "Texto honesto" --dry-run
 python3 scripts/treasury_agent.py --dry-run
 python3 scripts/decision_engine.py --dry-run
 python3 scripts/calibrador.py --dry-run
+python3 scripts/stripe_integration.py --dry-run
 ```
 
 Los comandos `remember` escriben memoria solo en SQLite local; los modos

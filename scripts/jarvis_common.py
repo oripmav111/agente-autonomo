@@ -28,6 +28,8 @@ def redact_secrets(text: str) -> str:
         "GROQ_API_KEY",
         "HF_TOKEN",
         "RESEND_API_KEY",
+        "STRIPE_SECRET_KEY",
+        "STRIPE_WEBHOOK_SECRET",
         "GITHUB_TOKEN",
         "GH_TOKEN",
     ):
