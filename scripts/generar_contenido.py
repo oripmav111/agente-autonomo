@@ -6,7 +6,8 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from scripts.openrouter_client import complete, redact_secrets
+from scripts.jarvis_common import redact_secrets
+from scripts.model_router import generate
 
 
 SYSTEM_PROMPT = (
@@ -39,13 +40,7 @@ def main() -> int:
         return 0
 
     try:
-        draft = complete(
-            [
-                {"role": "system", "content": SYSTEM_PROMPT},
-                {"role": "user", "content": prompt},
-            ],
-            max_tokens=1200,
-        )
+        draft = generate(prompt, system=SYSTEM_PROMPT, max_tokens=1200)
     except RuntimeError as error:
         print(redact_secrets(str(error)), file=sys.stderr)
         return 1

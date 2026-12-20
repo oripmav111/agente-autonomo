@@ -1,57 +1,73 @@
-name: Reporte semanal
+name: JARVIS reporte semanal
 
 on:
   schedule:
-    - cron: "0 13 * * 0"
+    - cron: "0 18 * * 0"
   workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Preparar el resumen sin crear issue ni enviar correo
+        required: true
+        type: boolean
+        default: true
 
 permissions:
-  contents: read
+  contents: write
   issues: write
+
+concurrency:
+  group: jarvis-state-writer
+  cancel-in-progress: false
 
 jobs:
   weekly-report:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: Checkout repository
+      - name: Checkout
         uses: actions/checkout@v4
+        with:
+          persist-credentials: true
 
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
+      - name: Restore persisted state
+        if: github.event_name != 'workflow_dispatch' || !inputs.dry_run
+        run: python scripts/jarvis_core.py --restore-only
+
       - name: Build weekly report
         env:
-          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
-          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
-          REPORT_PATH: ${{ runner.temp }}/agente-reporte-semanal.md
-        run: python scripts/enviar_reporte_diario.py --weekly --build-only
+          REPORT_PATH: ${{ runner.temp }}/jarvis-reporte-semanal.md
+        run: python scripts/notificar.py --kind weekly --build-only
 
       - name: Create or find this week's issue
+        if: github.event_name != 'workflow_dispatch' || !inputs.dry_run
         id: weekly-issue
         uses: actions/github-script@v7
         env:
-          REPORT_PATH: ${{ runner.temp }}/agente-reporte-semanal.md
+          REPORT_PATH: ${{ runner.temp }}/jarvis-reporte-semanal.md
         with:
           script: |
             const fs = require("fs");
             const now = new Date();
-            const isoDate = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate()));
-            isoDate.setUTCDate(isoDate.getUTCDate() + 4 - (isoDate.getUTCDay() || 7));
-            const year = isoDate.getUTCFullYear();
+            const thursday = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate()));
+            thursday.setUTCDate(thursday.getUTCDate() + 4 - (thursday.getUTCDay() || 7));
+            const year = thursday.getUTCFullYear();
             const yearStart = new Date(Date.UTC(year, 0, 1));
-            const week = Math.ceil((((isoDate - yearStart) / 86400000) + 1) / 7);
-            const title = `Reporte semanal ${year}-W${String(week).padStart(2, "0")}`;
-            const marker = "<!-- weekly-report-email-sent -->";
+            const week = Math.ceil((((thursday - yearStart) / 86400000) + 1) / 7);
+            const title = `JARVIS resumen semanal ${year}-W${String(week).padStart(2, "0")}`;
+            const marker = "<!-- jarvis-weekly-email-sent -->";
             const report = fs.readFileSync(process.env.REPORT_PATH, "utf8")
               .replace(/@/g, "@\u200b");
             const { owner, repo } = context.repo;
-            const { data: issues } = await github.rest.issues.listForRepo({
-              owner, repo, state: "all", per_page: 100
+            const { data: matches } = await github.rest.search.issuesAndPullRequests({
+              q: `repo:${owner}/${repo} is:issue in:title "${title}"`,
+              per_page: 100
             });
-            let issue = issues.find(item => !item.pull_request && item.title === title);
+            let issue = matches.items.find(item => item.title === title);
             if (!issue) {
               const { data: created } = await github.rest.issues.create({
                 owner, repo, title, body: report
@@ -61,23 +77,22 @@ jobs:
             core.setOutput("issue_number", String(issue.number));
             core.setOutput("send_email", issue.body?.trimEnd().endsWith(marker) ? "false" : "true");
 
-      - name: Send weekly email once
+      - name: Send weekly email
         id: weekly-email
-        if: steps.weekly-issue.outputs.send_email == 'true'
+        if: (github.event_name != 'workflow_dispatch' || !inputs.dry_run) && steps.weekly-issue.outputs.send_email == 'true'
         env:
-          REPORT_PATH: ${{ runner.temp }}/agente-reporte-semanal.md
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
           RESEND_FROM_EMAIL: ${{ vars.RESEND_FROM_EMAIL }}
-        run: python scripts/enviar_reporte_diario.py --weekly --send-existing
+        run: python scripts/notificar.py --kind weekly
 
       - name: Mark weekly email as sent
-        if: steps.weekly-email.outcome == 'success' && steps.weekly-issue.outputs.send_email == 'true'
+        if: (github.event_name != 'workflow_dispatch' || !inputs.dry_run) && steps.weekly-email.outcome == 'success' && steps.weekly-issue.outputs.send_email == 'true'
         uses: actions/github-script@v7
         env:
           ISSUE_NUMBER: ${{ steps.weekly-issue.outputs.issue_number }}
         with:
           script: |
-            const marker = "<!-- weekly-report-email-sent -->";
+            const marker = "<!-- jarvis-weekly-email-sent -->";
             const { owner, repo } = context.repo;
             const issue_number = Number(process.env.ISSUE_NUMBER);
             const { data: issue } = await github.rest.issues.get({ owner, repo, issue_number });
@@ -87,3 +102,9 @@ jobs:
                 body: `${issue.body || ""}\n\n${marker}`
               });
             }
+
+      - name: Persist notification state
+        if: always() && (github.event_name != 'workflow_dispatch' || !inputs.dry_run)
+        env:
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: python scripts/jarvis_core.py --persist-only

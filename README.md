@@ -1,68 +1,101 @@
-# Agente autónomo
+# JARVIS — asistente de oportunidades con revisión humana
 
-Sistema diario y semanal para GitHub Actions. Ejecuta tareas predefinidas,
-registra resultados, envía reportes por Resend y puede reparar fallos en ramas
-`fix/` después de pasar las pruebas. Las ramas requieren revisión humana y no
-se mezclan automáticamente en `main`.
+JARVIS recopila oportunidades desde feeds allowlisted, calcula ROI solo cuando
+hay cifras suficientes, procesa ideas sin ejecutar su contenido y genera
+borradores locales. No aplica a empleos, no publica, no cobra y no opera
+cuentas externas. Los USD 100/semana son una meta, no una promesa.
 
-El generador de contenido solo devuelve un borrador de una pieza por llamada;
-no publica contenido, envía mensajes ni automatiza interacciones sociales.
+La especificación vigente está en [ORDEN_MAESTRA_JARVIS.md](./ORDEN_MAESTRA_JARVIS.md).
+Las decisiones conservadoras y fuentes no disponibles están en
+[SUPUESTOS.md](./SUPUESTOS.md).
 
-## Configuración de GitHub
+## Configuración
 
-En **Settings → Secrets and variables → Actions → Secrets**, crea:
+En **Settings → Secrets and variables → Actions**, configura solo lo que
+habilites:
 
-- `OPENROUTER_API_KEY`: clave para `gptme`, reparaciones limitadas y generación
-  individual de borradores. Solo se usa con el modelo gratuito configurado.
-- `RESEND_API_KEY`: clave para los reportes por correo.
+**Secrets**
 
-En **Variables**, crea `RESEND_FROM_EMAIL` con una dirección remitente verificada
-en Resend. Aunque las claves son los únicos secretos requeridos, Resend también
-necesita este remitente no secreto.
+- `OPENROUTER_API_KEY`: modelo `:free` únicamente.
+- `RESEND_API_KEY`: reportes por correo.
+- `GEMINI_API_KEY`: opcional; requiere verificar/habilitar nivel gratuito con
+  `GEMINI_FREE_TIER_CONFIRMED=true`.
+- `GROQ_API_KEY`: opcional; requiere verificación humana y
+  `GROQ_FREE_TIER_CONFIRMED=true`.
+- `HF_TOKEN`: solo usar con `HF_FREE_TIER_CONFIRMED=true` después de que el
+  dueño compruebe una cuota gratuita efectiva. La documentación actual indica
+  que las cuentas Free no reciben créditos de inferencia; déjalo sin configurar.
 
-GitHub Actions proporciona `GITHUB_TOKEN` automáticamente. No lo agregues como
-secreto. El workflow diario lo limita a publicar ramas `fix/`; el semanal solo
-puede crear issues. Ninguno puede escribir directamente en `main`.
+**Variables**
 
-El issue semanal hereda la visibilidad del repositorio. No guardes información
-confidencial en `LOG.md`, `TAREAS.md` ni `PENDIENTES_SEMANA.md`.
+- `RESEND_FROM_EMAIL`: remitente verificado de Resend.
+- `GEMINI_MODEL` / `GROQ_MODEL`: modelo gratuito actualmente habilitado por el
+  proveedor, comprobado por el dueño.
+- `HF_MODEL`: solo si Hugging Face ofrece una cuota gratuita verificada para la
+  cuenta.
+
+Actions proporciona `GITHUB_TOKEN`; no lo guardes como secreto. El ciclo solo
+puede publicar estado allowlisted en `jarvis/state`; las reparaciones van a
+`fix/`. No se escribe automáticamente en `main`.
 
 ## Workflows
 
-- `ciclo-diario.yml`: diario a las 12:00 UTC y ejecutable manualmente. Revisa
-  el estado con `gptme`, comprueba tareas, intenta hasta tres parches seguros y
-  envía un reporte diario. El correo de bienvenida es opcional en la ejecución
-  manual mediante `send_welcome`.
-- `reporte-semanal.yml`: domingo a las 13:00 UTC y ejecutable manualmente.
-  Envía un resumen e intenta crear un issue por semana ISO, evitando duplicados
-  en reintentos.
+- `jarvis-ciclo.yml`: cada 4 horas y manual; procesa ideas, oportunidades,
+  puntuación, un borrador limitado, dashboard, notificación y estado.
+- `doctor-reparacion.yml`: diario; restaura estado, ejecuta pruebas, intenta
+  hasta tres reparaciones y publica solo estado allowlisted en `jarvis/state`;
+  cualquier código reparado queda en `fix/`.
+- `reporte-semanal.yml`: domingo 18:00 UTC, correo y issue semanal idempotente.
+- `dashboard-pages.yml`: despliega el dashboard estático desde `jarvis/state`.
 
-El reparador solo modifica archivos Python existentes bajo `scripts/`, pasa la
-comprobación antes de publicar la rama y revierte los cambios si no la supera.
-Los subprocesos no reciben secretos. El daemon se niega a ejecutarse como
-`root`; no ejecuta comandos arbitrarios.
+Schedules pueden retrasarse y están sujetos a límites de Actions; no hay un
+proceso permanente en ejecución.
 
-## Tareas y generación de contenido
+## Datos y revisión
 
-`TAREAS.md` solo acepta identificadores exactos: `run-tests` y `check-syntax`.
-No evalúa comandos escritos en Markdown.
+Edita `OBJETIVO.md`, `IDEAS_INBOX.md` y `TAREAS.md` en `main`. La bandeja `idea`
+y archivos de entrada son no confiables: ideas bloqueadas por riesgo se
+clasifican, nunca ejecutan. Para puntuar una oportunidad, completa manualmente
+los campos `payout_potential_usd`, `success_probability`, `effort_hours` y
+`risk_factor` en `OPORTUNIDADES.json`; si faltan, no se inventa el ROI.
 
-Para generar un borrador individual:
+Los borradores viven en `drafts/` en la rama `jarvis/state`; requieren revisión
+humana. Issues y dashboard pueden ser públicos si el repositorio es público;
+no pongas información confidencial en ellos.
+Tras 42 ciclos sin tracción, la estrategia activa se depreca y el sistema pivota
+a la alternativa puntuada de mayor ROI; sin alternativa calculable, pasa a
+borradores de ideas digitales, sin afirmar demanda o ingresos.
+
+Paper trading usa datos CSV locales/sintéticos y nunca conecta a exchange ni
+wallet. Bug bounty se limita a fuentes públicas pasivas y borradores sobre
+observaciones humanas; no se ejecutan scans ni pruebas.
+
+## Primera prueba manual
+
+1. Sube el commit a `main`.
+2. En **Actions**, selecciona **JARVIS ciclo**, elige `main` y pulsa **Run
+   workflow** con `dry_run=true` para validar sin llamadas externas. Para el
+   primer ciclo real, configura las claves necesarias y establece `dry_run=false`.
+3. Para el dashboard, ejecuta **JARVIS dashboard** una vez; Pages debe estar
+   habilitado en Settings → Pages con fuente GitHub Actions. En ejecución
+   manual, `publish` debe ser `true`.
+4. El correo real requiere `RESEND_API_KEY` y `RESEND_FROM_EMAIL`. Si no están,
+   la ejecución registra el bloqueo sin enviar solicitudes externas.
+
+El workflow semanal permite un `dry_run=true` predeterminado. Para crear el
+issue y enviar el correo manualmente, ejecuta **JARVIS reporte semanal** con
+`dry_run=false`.
+
+## Validación local
 
 ```bash
-python3 scripts/generar_contenido.py "Tema del borrador"
+python3 -m unittest discover -s tests -v
+python3 scripts/jarvis_core.py --dry-run
+python3 scripts/model_router.py --dry-run
+python3 scripts/income_scout.py --dry-run
+python3 scripts/ideas_intake.py --dry-run
+python3 scripts/doctor_agent.py --dry-run
+python3 scripts/dashboard_agent.py --dry-run
 ```
 
-El prompt se envía a OpenRouter; no incluyas información confidencial. El
-resultado se imprime en pantalla y requiere publicación manual.
-
-## Comprobaciones locales
-
-```bash
-python3 scripts/daemon_autonomo.py --dry-run
-python3 scripts/auto_reparar.py --dry-run
-python3 scripts/enviar_reporte_diario.py --dry-run
-python3 -m unittest discover -s tests
-```
-
-Los modos `--dry-run` no llaman a OpenRouter o Resend ni modifican archivos.
+Los modos de prueba no contactan servicios ni persisten cambios.

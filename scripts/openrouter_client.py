@@ -3,17 +3,10 @@ import os
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
+from scripts.jarvis_common import redact_secrets
 
 OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions"
 OPENROUTER_MODEL = "prime-intellect/intellect-4:free"
-
-
-def redact_secrets(text: str) -> str:
-    for name in ("OPENROUTER_API_KEY", "RESEND_API_KEY", "GITHUB_TOKEN", "GH_TOKEN"):
-        secret = os.environ.get(name)
-        if secret:
-            text = text.replace(secret, "[REDACTED]")
-    return text
 
 
 def complete(messages: list[dict[str, str]], max_tokens: int = 2000) -> str:

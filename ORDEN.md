@@ -1,11 +1,14 @@
-# ORDEN — Especificación maestra del proyecto
+# ORDEN — Controles base del proyecto
 
-## 1. Objetivo
+La especificación funcional vigente es [ORDEN_MAESTRA_JARVIS.md](./ORDEN_MAESTRA_JARVIS.md).
+En caso de conflicto, se conservan siempre los límites de seguridad, coste
+cero, revisión humana y no escritura automática en `main` de ambos documentos.
 
-Ejecutar un agente diario y un resumen semanal en GitHub Actions. El sistema
-usa `gptme` y OpenRouter para comprobaciones acotadas, registra actividad,
-envía reportes mediante Resend y conserva las reparaciones en ramas para
-revisión humana. El generador de contenido solo produce borradores.
+## 1. Objetivo heredado
+
+Las instrucciones históricas de inicialización se conservan como referencia.
+La operación actual se define en `ORDEN_MAESTRA_JARVIS.md`; las tareas antiguas
+no autorizan por sí solas nuevos permisos, gastos, publicaciones o escrituras.
 
 No ejecutar envíos de correo ni llamadas pagadas durante la configuración
 inicial. Las credenciales se obtienen exclusivamente de GitHub Actions Secrets.
@@ -82,6 +85,9 @@ PENDIENTES_SEMANA.md
 Configurar en GitHub Actions los secretos:
 
 - `OPENROUTER_API_KEY`: clave de OpenRouter utilizada por `gptme`.
+- `GEMINI_API_KEY`, `GROQ_API_KEY` y `HF_TOKEN` solo se configuran si el dueño
+  verifica el nivel gratuito y habilita explícitamente ese proveedor. Hugging
+  Face puede requerir créditos de pago.
 - `RESEND_API_KEY`: clave de Resend utilizada para correo.
 - `GITHUB_TOKEN` lo proporciona GitHub Actions automáticamente; no crear un
   secreto manual para él.
@@ -141,18 +147,19 @@ con la del repositorio.
   completadas se marcan en `TAREAS.md`; registrar resultados y errores en
   `LOG.md`.
 - `scripts/auto_reparar.py` puede hacer como máximo tres intentos de parche por
-  comprobación fallida. Usar únicamente el modelo gratuito
-  `prime-intellect/intellect-4:free`, sin fallback de pago.
+  comprobación fallida. No se permiten fallbacks que puedan cobrar.
 - La propuesta solo puede cambiar archivos Python existentes bajo `scripts/`.
   Rechazar rutas externas, enlaces simbólicos, altas/bajas de archivos,
   cambios de modo, parches binarios o respuestas que no sean diffs válidos.
 - Aplicar cada parche temporalmente, repetir la comprobación que falló y
   revertir el parche si sigue fallando. Si pasa en GitHub Actions, conservarlo
   en una rama `fix/` para revisión humana; nunca hacer merge automático a `main`.
-- El workflow diario solo recibe `contents: write` para publicar ramas `fix/`.
-  No debe modificar `main`, crear issues ni conceder permisos de administración.
+- Los workflows diarios solo reciben `contents: write` para publicar ramas
+  `fix/` y archivos allowlisted en `jarvis/state`; ninguno puede modificar
+  `main` ni conceder permisos de administración.
 - El workflow semanal debe enviar un único correo y crear como máximo un issue
-  por semana ISO. Su permiso de GitHub se limita a `issues: write`.
+  por semana ISO. Sus permisos se limitan a `issues: write` y a `contents:
+  write` para guardar estado allowlisted en `jarvis/state`.
 - Pasar a OpenRouter solo el código Python permitido y la salida de la
   comprobación fallida, con secretos redactados. No pasar secretos a los
   subprocesos de pruebas.
@@ -160,3 +167,14 @@ con la del repositorio.
   No publica, comenta, da likes, contacta usuarios ni automatiza redes sociales.
 - El modo `--dry-run` no debe llamar a OpenRouter ni Resend ni modificar
   archivos.
+
+## 8. Vigencia y Jarvis
+
+Las secciones anteriores describen el arranque y el agente legado. La
+arquitectura vigente, los workflows y los guardrails de Jarvis se detallan en
+`ORDEN_MAESTRA_JARVIS.md`, que prevalece ante diferencias de nombres,
+frecuencia, proveedores o archivos. Se mantiene la prohibición de root,
+comandos arbitrarios, pagos, publicaciones y escrituras automáticas en `main`.
+La única persistencia automática de Jarvis está limitada a archivos de datos
+allowlisted en `jarvis/state`; el contenido y las reparaciones requieren
+revisión humana.

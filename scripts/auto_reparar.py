@@ -10,6 +10,7 @@ if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
 from scripts import daemon_autonomo as agent
+from scripts import model_router
 
 
 MAX_ATTEMPTS = 3
@@ -74,18 +75,22 @@ def repair_task(task_id: str, failure_output: str, dry_run: bool) -> tuple[bool,
         return False, "Dry-run: no se solicitaron ni aplicaron parches."
     if not agent.source_is_clean():
         return False, "No se solicitó parche porque scripts/ tiene cambios locales."
-    if not os.environ.get("OPENROUTER_API_KEY"):
-        return False, "Falta OPENROUTER_API_KEY; no se solicitó un parche."
+    if not model_router.enabled_provider_names():
+        return False, "No hay proveedor gratuito habilitado; no se solicitó un parche."
 
     latest_failure = failure_output
     for attempt in range(1, MAX_ATTEMPTS + 1):
         try:
+            source_files = agent.patch_sources(latest_failure)
             patch = agent.request_patch(
                 task_id,
                 f"Intento de reparación {attempt} de {MAX_ATTEMPTS}.\n{latest_failure}",
+                source_files,
             )
-            targets = agent.validate_patch(patch)
-            fixed, message, _artifact = agent.apply_and_verify_patch(patch, task_id)
+            targets = agent.validate_patch(patch, source_files)
+            fixed, message, _artifact = agent.apply_and_verify_patch(
+                patch, task_id, source_files
+            )
         except (OSError, RuntimeError, ValueError, subprocess.SubprocessError) as error:
             latest_failure = agent.redact_secrets(str(error))
             continue

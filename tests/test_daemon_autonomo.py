@@ -38,6 +38,9 @@ class ParseTasksTests(unittest.TestCase):
             os.environ,
             {
                 "OPENROUTER_API_KEY": "openrouter-test",
+                "GEMINI_API_KEY": "gemini-test",
+                "GROQ_API_KEY": "groq-test",
+                "HF_TOKEN": "hf-test",
                 "RESEND_API_KEY": "resend-test",
                 "RESEND_FROM_EMAIL": "agent@example.test",
                 "GITHUB_TOKEN": "github-test",
@@ -49,6 +52,9 @@ class ParseTasksTests(unittest.TestCase):
             environment = daemon_autonomo.safe_environment()
 
         self.assertNotIn("OPENROUTER_API_KEY", environment)
+        self.assertNotIn("GEMINI_API_KEY", environment)
+        self.assertNotIn("GROQ_API_KEY", environment)
+        self.assertNotIn("HF_TOKEN", environment)
         self.assertNotIn("RESEND_API_KEY", environment)
         self.assertNotIn("RESEND_FROM_EMAIL", environment)
         self.assertNotIn("GITHUB_TOKEN", environment)
@@ -57,6 +63,30 @@ class ParseTasksTests(unittest.TestCase):
 
 
 class PatchValidationTests(unittest.TestCase):
+    def test_patch_context_selects_the_script_related_to_a_test_failure(self):
+        sources = daemon_autonomo.patch_sources(
+            'File "/repo/tests/test_income_scout.py", line 42, in test_parser'
+        )
+
+        self.assertEqual(
+            sources,
+            (daemon_autonomo.ROOT / "scripts" / "income_scout.py",),
+        )
+
+    def test_patch_cannot_modify_a_script_outside_selected_context(self):
+        patch_text = (
+            "diff --git a/scripts/notify.py b/scripts/notify.py\n"
+            "--- a/scripts/notify.py\n"
+            "+++ b/scripts/notify.py\n"
+            "@@ -1 +1 @@\n"
+            "-old\n"
+            "+new\n"
+        )
+        allowed = (daemon_autonomo.ROOT / "scripts" / "daemon_autonomo.py",)
+
+        with self.assertRaisesRegex(ValueError, "contexto seleccionado"):
+            daemon_autonomo.validate_patch(patch_text, allowed)
+
     def test_accepts_a_diff_for_an_existing_agent_script(self):
         patch_text = (
             "diff --git a/scripts/notify.py b/scripts/notify.py\n"

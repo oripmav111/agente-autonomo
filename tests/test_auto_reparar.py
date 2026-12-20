@@ -61,7 +61,7 @@ class RepairTaskTests(unittest.TestCase):
         self.assertIn("Dry-run", message)
         request.assert_not_called()
 
-    def test_missing_api_key_does_not_retry_or_call_the_model(self):
+    def test_missing_free_provider_does_not_retry_or_call_the_model(self):
         with (
             patch.dict(os.environ, {}, clear=True),
             patch.object(auto_reparar.agent, "source_is_clean", return_value=True),
@@ -70,7 +70,7 @@ class RepairTaskTests(unittest.TestCase):
             repaired, message = auto_reparar.repair_task("run-tests", "failure", False)
 
         self.assertFalse(repaired)
-        self.assertIn("OPENROUTER_API_KEY", message)
+        self.assertIn("proveedor gratuito", message)
         request.assert_not_called()
 
     def test_local_repair_does_not_push_a_branch(self):

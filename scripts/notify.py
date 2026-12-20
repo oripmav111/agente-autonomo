@@ -1,8 +1,15 @@
 import json
 import os
 import sys
+from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
+
+SCRIPT_ROOT = Path(__file__).resolve().parents[1]
+if str(SCRIPT_ROOT) not in sys.path:
+    sys.path.insert(0, str(SCRIPT_ROOT))
+
+from scripts.jarvis_common import redact_secrets
 
 
 RESEND_API_URL = "https://api.resend.com/emails"
@@ -45,10 +52,10 @@ def send_email(subject: str = SUBJECT, text: str = BODY) -> str:
         with urlopen(request, timeout=30) as response:
             response_body = response.read()
     except HTTPError as error:
-        detail = error.read().decode("utf-8", errors="replace")
+        detail = redact_secrets(error.read().decode("utf-8", errors="replace"))
         raise RuntimeError(f"Resend respondió con HTTP {error.code}: {detail}") from error
     except URLError as error:
-        raise RuntimeError(f"No se pudo conectar con Resend: {error.reason}") from error
+        raise RuntimeError(f"No se pudo conectar con Resend: {redact_secrets(str(error.reason))}") from error
 
     try:
         result = json.loads(response_body)

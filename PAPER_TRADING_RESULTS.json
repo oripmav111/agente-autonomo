@@ -1,0 +1,6 @@
+{
+  "status": "SKIPPED",
+  "simulation_only": true,
+  "reason": "No hay un CSV histórico local configurado; no se descargan datos.",
+  "orders": 0
+}
