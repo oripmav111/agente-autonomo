@@ -2,9 +2,9 @@
 
 ## 1. Objetivo
 
-Preparar la base de un agente diario que se ejecute en GitHub Actions, use
-`gptme` con OpenRouter y pueda enviar notificaciones por correo mediante
-Resend. El proyecto debe respetar las reglas de `.github/copilot-instructions.md`.
+Ejecutar un agente diario en GitHub Actions que use `gptme` con OpenRouter,
+procese tareas permitidas, registre su actividad y envíe un reporte por Resend.
+El proyecto debe respetar las reglas de `.github/copilot-instructions.md`.
 
 No ejecutar envíos de correo ni llamadas pagadas durante la configuración
 inicial. Las credenciales se obtienen exclusivamente de GitHub Actions Secrets.
@@ -51,6 +51,9 @@ Al comenzar el proyecto:
 - Mantener el uso dentro del presupuesto gratuito; no añadir servicios de pago.
 - No guardar secretos, tokens ni contraseñas en archivos versionados.
 - Validar los cambios sin enviar correos ni iniciar ejecuciones con costo.
+- No ejecutar el agente como `root` ni conceder permisos de escritura al token de
+  GitHub Actions.
+- No ejecutar texto arbitrario de `TAREAS.md` como comando de shell.
 
 ## 4. Estructura requerida
 
@@ -104,3 +107,36 @@ El correo de bienvenida debe ser texto plano y usar este formato:
 El remitente debe configurarse con un dominio verificado en Resend. No inventar
 ni codificar una dirección de remitente; obtenerla de la variable de entorno
 `RESEND_FROM_EMAIL`.
+
+### 6.3 Reporte diario
+
+El agente debe enviar un reporte de texto plano al mismo destinatario, usando
+Resend y `RESEND_FROM_EMAIL`. El reporte resume las comprobaciones, tareas
+ejecutadas y si se generó una propuesta de parche. No debe incluir claves,
+tokens ni valores de secretos.
+
+## 7. Operación autónoma segura
+
+- `scripts/daemon_autonomo.py` debe negarse a ejecutarse con UID 0.
+- Las únicas tareas permitidas son identificadores explícitos asociados en el
+  código a comandos fijos. No se aceptan argumentos, tuberías, sustituciones ni
+  comandos arbitrarios escritos en `TAREAS.md`.
+- Ejecutar el conjunto de pruebas como comprobación diaria. Las tareas
+  completadas se marcan en `TAREAS.md`; registrar resultados y errores en
+  `LOG.md`.
+- Ante un fallo, se permite como máximo una solicitud a OpenRouter y un intento
+  de aplicar una propuesta. Usar únicamente el modelo gratuito
+  `prime-intellect/intellect-4:free`, sin fallback de pago.
+- La propuesta solo puede cambiar archivos Python existentes bajo `scripts/`.
+  Rechazar rutas externas, enlaces simbólicos, altas/bajas de archivos,
+  cambios de modo, parches binarios o respuestas que no sean diffs válidos.
+- Aplicar el parche temporalmente, repetir la comprobación que falló y revertir
+  los cambios del parche si la comprobación sigue fallando. Si pasa, conservar
+  el cambio localmente y guardar el diff para revisión humana.
+- Nunca confirmar ni subir automáticamente un parche. En GitHub Actions,
+  mantener `contents: read` y publicar el diff como artefacto cuando exista.
+- Pasar a OpenRouter solo el código Python permitido y la salida de la
+  comprobación fallida, con secretos redactados. No pasar secretos a los
+  subprocesos de pruebas.
+- El modo `--dry-run` no debe llamar a OpenRouter ni Resend ni modificar
+  archivos.

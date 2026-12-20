@@ -17,21 +17,19 @@ Recibirás aquí las notificaciones del proyecto.
 — Agente diario"""
 
 
-def main() -> int:
+def send_email(subject: str = SUBJECT, text: str = BODY) -> str:
     api_key = os.environ.get("RESEND_API_KEY")
     sender = os.environ.get("RESEND_FROM_EMAIL")
     if not api_key:
-        print("Falta la variable de entorno RESEND_API_KEY.", file=sys.stderr)
-        return 1
+        raise RuntimeError("Falta la variable de entorno RESEND_API_KEY.")
     if not sender:
-        print("Falta la variable de entorno RESEND_FROM_EMAIL.", file=sys.stderr)
-        return 1
+        raise RuntimeError("Falta la variable de entorno RESEND_FROM_EMAIL.")
 
     payload = {
         "from": sender,
         "to": [RECIPIENT],
-        "subject": SUBJECT,
-        "text": BODY,
+        "subject": subject,
+        "text": text,
     }
     request = Request(
         RESEND_API_URL,
@@ -48,23 +46,29 @@ def main() -> int:
             response_body = response.read()
     except HTTPError as error:
         detail = error.read().decode("utf-8", errors="replace")
-        print(f"Resend respondió con HTTP {error.code}: {detail}", file=sys.stderr)
-        return 1
+        raise RuntimeError(f"Resend respondió con HTTP {error.code}: {detail}") from error
     except URLError as error:
-        print(f"No se pudo conectar con Resend: {error.reason}", file=sys.stderr)
-        return 1
+        raise RuntimeError(f"No se pudo conectar con Resend: {error.reason}") from error
 
     try:
         result = json.loads(response_body)
     except json.JSONDecodeError:
-        print("Resend devolvió una respuesta JSON no válida.", file=sys.stderr)
-        return 1
+        raise RuntimeError("Resend devolvió una respuesta JSON no válida.") from None
 
     if not isinstance(result, dict) or not isinstance(result.get("id"), str):
-        print("La respuesta de Resend no contiene un ID de correo válido.", file=sys.stderr)
+        raise RuntimeError("La respuesta de Resend no contiene un ID de correo válido.")
+
+    return result["id"]
+
+
+def main() -> int:
+    try:
+        email_id = send_email()
+    except RuntimeError as error:
+        print(str(error), file=sys.stderr)
         return 1
 
-    print(f"Correo enviado correctamente. ID: {result['id']}")
+    print(f"Correo enviado correctamente. ID: {email_id}")
     return 0
 
 
