@@ -24,3 +24,4 @@
 - La DLQ respeta un máximo de seis intentos totales; por ello usa los cinco backoffs previos (hasta 12h) y no programa un séptimo intento a 24h.
 - La Fase 2 integra memoria, feeds públicos y resúmenes dentro del ciclo; el scanner de foros solo consulta RSS allowlisted y no realiza interacciones ni scraping.
 - El empaquetado de productos crea archivos ZIP locales con borradores y manifiesto; no publica, vende ni cobra.
+- La Fase 3 genera sitio, borradores de tráfico/leads, analítica propia, variantes A/B, bloqueo de cobro, tesorería y decisiones EV sin publicar, gastar ni activar proveedores.

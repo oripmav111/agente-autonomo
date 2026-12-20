@@ -14,20 +14,29 @@ if str(SCRIPT_ROOT) not in sys.path:
     sys.path.insert(0, str(SCRIPT_ROOT))
 
 from scripts import (
+    ab_tester,
     brain,
+    conversion_tracker,
+    decision_engine,
     dlq,
     builder_agent,
     dashboard_agent,
     foros_scanner,
     ideas_intake,
+    income_activator,
+    ingresos,
     income_scout,
     heartbeat,
+    lead_hunter,
     memoria_resumen,
     model_router,
     notificar,
     paper_trading_agent,
     product_packager,
+    seo_traffic_engine,
     strategy_scorer,
+    traffic_distributor,
+    treasury_agent,
 )
 from scripts.jarvis_common import (
     ROOT,
@@ -53,6 +62,11 @@ STATE_FILES = (
     "FOROS.json",
     "MEMORIA_RESUMIDA.md",
     "MEMORIA_CONVERSACION.md",
+    "TRAFFIC_DRAFTS.json",
+    "AB_VARIANTS.json",
+    "INCOME_ACTIVATION.json",
+    "TREASURY_PLAN.json",
+    "CONVERSION_EVENTS.json",
     "STRATEGY_STATE.json",
     "TAREAS.md",
 )
@@ -282,6 +296,14 @@ def run_cycle(*, dry_run: bool = False, skip_notification: bool = False) -> dict
                 "allowlisted RSS scout",
                 "public forum scan",
                 "ROI scoring",
+                "static SEO",
+                "local traffic drafts",
+                "lead drafts",
+                "conversion counter",
+                "A/B variants",
+                "income activation check",
+                "verified income summary",
+                "treasury proposal",
                 "optional local simulation",
                 "one draft",
                 "memory summary",
@@ -320,6 +342,25 @@ def run_cycle(*, dry_run: bool = False, skip_notification: bool = False) -> dict
         try:
             outcomes[name] = operation()
         except (OSError, RuntimeError, ValueError) as error:
+            safe_message = redact_secrets(str(error))
+            outcomes[name] = {"error": safe_message[:300]}
+            errors.append(f"{name}: {safe_message[:200]}")
+            append_log(f"Core {name}: {safe_message[:300]}")
+
+    phase3_steps = (
+        ("seo", lambda: seo_traffic_engine.update()),
+        ("traffic", lambda: traffic_distributor.prepare()),
+        ("leads", lambda: lead_hunter.prepare()),
+        ("conversion", lambda: conversion_tracker.record(event="cycle")),
+        ("ab", lambda: ab_tester.create_variants()),
+        ("income_activation", lambda: income_activator.status()),
+        ("income", lambda: ingresos.summary()),
+        ("treasury", lambda: treasury_agent.plan()),
+    )
+    for name, operation in phase3_steps:
+        try:
+            outcomes[name] = operation()
+        except (OSError, RuntimeError, TypeError, ValueError) as error:
             safe_message = redact_secrets(str(error))
             outcomes[name] = {"error": safe_message[:300]}
             errors.append(f"{name}: {safe_message[:200]}")

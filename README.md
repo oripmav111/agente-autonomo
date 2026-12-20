@@ -106,6 +106,17 @@ python3 scripts/dashboard_agent.py --dry-run
 python3 scripts/memoria_resumen.py --dry-run
 python3 scripts/foros_scanner.py --dry-run
 python3 scripts/product_packager.py drafts/example.md --dry-run
+python3 scripts/seo_traffic_engine.py --dry-run
+python3 scripts/traffic_distributor.py --dry-run
+python3 scripts/lead_hunter.py --dry-run
+python3 scripts/conversion_tracker.py --dry-run
+python3 scripts/ab_tester.py --dry-run
+python3 scripts/income_activator.py --dry-run
+python3 scripts/ingresos.py --dry-run
+python3 scripts/persuasion_agent.py --text "Texto honesto" --dry-run
+python3 scripts/treasury_agent.py --dry-run
+python3 scripts/decision_engine.py --dry-run
+python3 scripts/calibrador.py --dry-run
 ```
 
 Los comandos `remember` escriben memoria solo en SQLite local; los modos
