@@ -1,0 +1,47 @@
+name: Agente diario
+
+on:
+  schedule:
+    - cron: "0 12 * * *"
+  workflow_dispatch:
+    inputs:
+      send_welcome:
+        description: Enviar el correo de bienvenida mediante Resend
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  daily-agent:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install gptme
+        run: python -m pip install --disable-pip-version-check gptme
+
+      - name: Review project status with gptme
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: >-
+          gptme -n --stop-on-answer
+          --model openrouter/prime-intellect/intellect-4:free
+          --tools read-only
+          "Lee ORDEN.md, ESTADO.md, LOG.md, SUPUESTOS.md y TAREAS.md. Resume brevemente el estado, las tareas pendientes y el siguiente paso. No modifiques archivos ni ejecutes comandos."
+
+      - name: Send welcome email
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.send_welcome }}
+        env:
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          RESEND_FROM_EMAIL: ${{ vars.RESEND_FROM_EMAIL }}
+        run: python scripts/notify.py
