@@ -1,6 +1,10 @@
 name: JARVIS ciclo
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/jarvis-ciclo.yml
   schedule:
     - cron: "0 */4 * * *"
   repository_dispatch:
