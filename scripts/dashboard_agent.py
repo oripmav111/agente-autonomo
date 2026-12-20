@@ -22,6 +22,14 @@ MAX_OPPORTUNITIES = 20
 MAX_DRAFTS = 50
 
 
+def _read_optional_json(relative: str, default: dict) -> dict:
+    try:
+        value = read_json(relative, default)
+    except StopIteration:
+        return default
+    return value if isinstance(value, dict) else default
+
+
 def _text(value, limit: int = 300) -> str:
     if not isinstance(value, str):
         return ""
@@ -35,7 +43,7 @@ def _safe_url(value) -> str:
 
 
 def render_dashboard() -> str:
-    opportunities_data = read_json("OPORTUNIDADES.json", {"opportunities": []})
+    opportunities_data = _read_optional_json("OPORTUNIDADES.json", {"opportunities": []})
     if not isinstance(opportunities_data, dict):
         opportunities_data = {"opportunities": []}
     opportunities = opportunities_data.get("opportunities", [])
@@ -63,11 +71,23 @@ def render_dashboard() -> str:
         for path in (safe_path("drafts")).glob("*.md")
         if path.is_file() and not path.is_symlink()
     )[:MAX_DRAFTS]
-    paper = read_json("PAPER_TRADING_RESULTS.json", {"status": "No hay simulación"})
+    paper = _read_optional_json("PAPER_TRADING_RESULTS.json", {"status": "No hay simulación"})
     paper_status = _text(str(paper.get("status", "No hay datos")) if isinstance(paper, dict) else "No hay datos")
     objective = read_text_if_present("OBJETIVO.md")
     goal = _text(next((line.split(":", 1)[1].strip() for line in objective.splitlines() if line.startswith("- Meta:")), "No configurada"))
     income_state = "Sin ingresos verificados; requiere confirmación humana."
+    income = _read_optional_json("INGRESOS.json", {"verified_usd": 0.0, "entries": 0})
+    verified_income = (
+        f"{float(income.get('verified_usd', 0.0)):.2f} USD verificados"
+        if isinstance(income, dict)
+        else "Sin ingresos verificados"
+    )
+    activation = _read_optional_json("INCOME_ACTIVATION.json", {"status": "BLOQUEADO_APROBACION_HUMANA"})
+    activation_state = _text(
+        activation.get("status", "BLOQUEADO_APROBACION_HUMANA")
+        if isinstance(activation, dict)
+        else "BLOQUEADO_APROBACION_HUMANA"
+    )
 
     opportunity_rows = []
     for item in top:
@@ -102,6 +122,7 @@ def render_dashboard() -> str:
   <h1>JARVIS — panel de revisión</h1>
   <p><small>Actualizado: {generated}. Los ROI son estimaciones, no ingresos.</small></p>
   <section><h2>Meta</h2><p>{goal}</p><p>{income_state}</p></section>
+  <section><h2>Ingresos y cobro</h2><p>{verified_income}. Estado de cobro: {activation_state}. No se ejecutan pagos.</p></section>
   <section><h2>Oportunidades puntuadas</h2><ul>{opportunity_html}</ul></section>
   <section><h2>Estrategias</h2><ul>{strategies_html}</ul></section>
   <section><h2>Borradores listos</h2><p>Solo para revisión humana; no se publican ni envían.</p><ul>{drafts_html}</ul></section>
