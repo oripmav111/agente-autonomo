@@ -22,3 +22,5 @@
 - No se implementan escaneo/explotación activa de Bug Bounty, fallback SMTP, modelos de pago, automatizaciones de redes sociales ni keepalive externo.
 - El router de medios solo crea placeholders locales; proveedores de imagen/video no se llaman hasta verificar precio, API y aprobación.
 - La DLQ respeta un máximo de seis intentos totales; por ello usa los cinco backoffs previos (hasta 12h) y no programa un séptimo intento a 24h.
+- La Fase 2 integra memoria, feeds públicos y resúmenes dentro del ciclo; el scanner de foros solo consulta RSS allowlisted y no realiza interacciones ni scraping.
+- El empaquetado de productos crea archivos ZIP locales con borradores y manifiesto; no publica, vende ni cobra.

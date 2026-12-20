@@ -7,20 +7,26 @@ import subprocess
 import sys
 import tempfile
 from pathlib import Path
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 SCRIPT_ROOT = Path(__file__).resolve().parents[1]
 if str(SCRIPT_ROOT) not in sys.path:
     sys.path.insert(0, str(SCRIPT_ROOT))
 
 from scripts import (
+    brain,
+    dlq,
     builder_agent,
     dashboard_agent,
+    foros_scanner,
     ideas_intake,
     income_scout,
+    heartbeat,
+    memoria_resumen,
     model_router,
     notificar,
     paper_trading_agent,
+    product_packager,
     strategy_scorer,
 )
 from scripts.jarvis_common import (
@@ -44,6 +50,9 @@ STATE_FILES = (
     "OPORTUNIDADES.json",
     "PAPER_TRADING_RESULTS.json",
     "PENDIENTES_SEMANA.md",
+    "FOROS.json",
+    "MEMORIA_RESUMIDA.md",
+    "MEMORIA_CONVERSACION.md",
     "STRATEGY_STATE.json",
     "TAREAS.md",
 )
@@ -266,11 +275,16 @@ def run_cycle(*, dry_run: bool = False, skip_notification: bool = False) -> dict
         return {
             "dry_run": True,
             "stages": [
+                "heartbeat",
+                "brain recall",
+                "DLQ pending",
                 "ideas intake",
                 "allowlisted RSS scout",
+                "public forum scan",
                 "ROI scoring",
                 "optional local simulation",
                 "one draft",
+                "memory summary",
                 "static dashboard",
                 "daily notification",
                 "state branch (disabled in dry-run)",
@@ -283,9 +297,23 @@ def run_cycle(*, dry_run: bool = False, skip_notification: bool = False) -> dict
     outcomes = {"restore": restore}
     errors = []
 
+    try:
+        brain.init()
+        outcomes["memory_recall"] = brain.recall("oportunidades estrategia borrador", limit=5)
+        heartbeat.record("cloud", status="OK", details={"cycle": "phase2"})
+        outcomes["heartbeat"] = heartbeat.status(warning_after=timedelta(hours=12))
+        outcomes["dlq"] = dlq.stats()
+        outcomes["expired"] = brain.forget_expired()
+    except (OSError, RuntimeError, TypeError, ValueError) as error:
+        safe_message = redact_secrets(str(error))
+        outcomes["memory"] = {"error": safe_message[:300]}
+        errors.append(f"memory: {safe_message[:200]}")
+        append_log(f"Core memoria: {safe_message[:300]}")
+
     steps = (
         ("ideas", lambda: ideas_intake.intake_ideas()),
         ("scout", lambda: income_scout.refresh_opportunities()),
+        ("forums", lambda: foros_scanner.scan()),
         ("scoring", lambda: strategy_scorer.score_opportunities()),
     )
     for name, operation in steps:
@@ -318,6 +346,31 @@ def run_cycle(*, dry_run: bool = False, skip_notification: bool = False) -> dict
     else:
         outcomes["builder"] = {"created": False, "reason": "No hay modelo gratuito habilitado."}
         append_log("Core: ningún proveedor gratuito de modelos está habilitado.")
+
+    if outcomes["builder"].get("created"):
+        try:
+            outcomes["product"] = product_packager.package_draft(outcomes["builder"]["path"])
+        except (OSError, RuntimeError, TypeError, ValueError) as error:
+            safe_message = redact_secrets(str(error))
+            outcomes["product"] = {"error": safe_message[:300]}
+            errors.append(f"product: {safe_message[:200]}")
+
+    try:
+        brain.remember(
+            "Ciclo completado: ideas, RSS permitidos, foros publicos y borradores locales procesados.",
+            tipo="resultado",
+            contexto={
+                "errors": len(errors),
+                "human_approval": True,
+                "external_actions": False,
+            },
+        )
+        outcomes["consolidation"] = brain.consolidate(days=1)
+        outcomes["memory_summary"] = memoria_resumen.refresh()
+    except (OSError, RuntimeError, TypeError, ValueError) as error:
+        safe_message = redact_secrets(str(error))
+        outcomes["memory_finalize"] = {"error": safe_message[:300]}
+        errors.append(f"memory_finalize: {safe_message[:200]}")
 
     try:
         outcomes["dashboard"] = dashboard_agent.update_dashboard()

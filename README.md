@@ -103,6 +103,9 @@ python3 scripts/income_scout.py --dry-run
 python3 scripts/ideas_intake.py --dry-run
 python3 scripts/doctor_agent.py --dry-run
 python3 scripts/dashboard_agent.py --dry-run
+python3 scripts/memoria_resumen.py --dry-run
+python3 scripts/foros_scanner.py --dry-run
+python3 scripts/product_packager.py drafts/example.md --dry-run
 ```
 
 Los comandos `remember` escriben memoria solo en SQLite local; los modos
