@@ -1,4 +1,4 @@
-name: Agente diario
+name: Ciclo diario
 
 on:
   schedule:
@@ -6,21 +6,23 @@ on:
   workflow_dispatch:
     inputs:
       send_welcome:
-        description: Enviar el correo de bienvenida mediante Resend
+        description: Enviar también el correo de bienvenida
         required: false
         type: boolean
         default: false
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
-  daily-agent:
+  daily-cycle:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          persist-credentials: true
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -32,13 +34,14 @@ jobs:
 
       - name: Review project status with gptme
         continue-on-error: true
+        timeout-minutes: 5
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
         run: >-
           gptme -n --stop-on-answer
           --model openrouter/prime-intellect/intellect-4:free
           --tools read-only
-          "Lee ORDEN.md, ESTADO.md, LOG.md, SUPUESTOS.md y TAREAS.md. Resume brevemente el estado, las tareas pendientes y el siguiente paso. No modifiques archivos ni ejecutes comandos."
+          "Lee ORDEN.md, ESTADO.md, LOG.md, SUPUESTOS.md, TAREAS.md y PENDIENTES_SEMANA.md. Resume brevemente el estado y las tareas. No modifiques archivos ni ejecutes comandos."
 
       - name: Send welcome email
         if: ${{ github.event_name == 'workflow_dispatch' && inputs.send_welcome }}
@@ -47,14 +50,25 @@ jobs:
           RESEND_FROM_EMAIL: ${{ vars.RESEND_FROM_EMAIL }}
         run: python scripts/notify.py
 
-      - name: Run bounded autonomous agent
+      - name: Attempt bounded repair on a fix branch
+        continue-on-error: true
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: python scripts/auto_reparar.py
+
+      - name: Run allow-listed tasks
+        if: always() && !cancelled()
+        run: python scripts/daemon_autonomo.py
+
+      - name: Send daily report
+        if: always() && !cancelled()
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
           RESEND_FROM_EMAIL: ${{ vars.RESEND_FROM_EMAIL }}
-        run: python scripts/daemon_autonomo.py
+        run: python scripts/enviar_reporte_diario.py
 
-      - name: Upload repair patch for review
+      - name: Upload repair diff for review
         if: always()
         uses: actions/upload-artifact@v4
         with:

@@ -1,0 +1,89 @@
+name: Reporte semanal
+
+on:
+  schedule:
+    - cron: "0 13 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  weekly-report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build weekly report
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          REPORT_PATH: ${{ runner.temp }}/agente-reporte-semanal.md
+        run: python scripts/enviar_reporte_diario.py --weekly --build-only
+
+      - name: Create or find this week's issue
+        id: weekly-issue
+        uses: actions/github-script@v7
+        env:
+          REPORT_PATH: ${{ runner.temp }}/agente-reporte-semanal.md
+        with:
+          script: |
+            const fs = require("fs");
+            const now = new Date();
+            const isoDate = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate()));
+            isoDate.setUTCDate(isoDate.getUTCDate() + 4 - (isoDate.getUTCDay() || 7));
+            const year = isoDate.getUTCFullYear();
+            const yearStart = new Date(Date.UTC(year, 0, 1));
+            const week = Math.ceil((((isoDate - yearStart) / 86400000) + 1) / 7);
+            const title = `Reporte semanal ${year}-W${String(week).padStart(2, "0")}`;
+            const marker = "<!-- weekly-report-email-sent -->";
+            const report = fs.readFileSync(process.env.REPORT_PATH, "utf8")
+              .replace(/@/g, "@\u200b");
+            const { owner, repo } = context.repo;
+            const { data: issues } = await github.rest.issues.listForRepo({
+              owner, repo, state: "all", per_page: 100
+            });
+            let issue = issues.find(item => !item.pull_request && item.title === title);
+            if (!issue) {
+              const { data: created } = await github.rest.issues.create({
+                owner, repo, title, body: report
+              });
+              issue = created;
+            }
+            core.setOutput("issue_number", String(issue.number));
+            core.setOutput("send_email", issue.body?.trimEnd().endsWith(marker) ? "false" : "true");
+
+      - name: Send weekly email once
+        id: weekly-email
+        if: steps.weekly-issue.outputs.send_email == 'true'
+        env:
+          REPORT_PATH: ${{ runner.temp }}/agente-reporte-semanal.md
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          RESEND_FROM_EMAIL: ${{ vars.RESEND_FROM_EMAIL }}
+        run: python scripts/enviar_reporte_diario.py --weekly --send-existing
+
+      - name: Mark weekly email as sent
+        if: steps.weekly-email.outcome == 'success' && steps.weekly-issue.outputs.send_email == 'true'
+        uses: actions/github-script@v7
+        env:
+          ISSUE_NUMBER: ${{ steps.weekly-issue.outputs.issue_number }}
+        with:
+          script: |
+            const marker = "<!-- weekly-report-email-sent -->";
+            const { owner, repo } = context.repo;
+            const issue_number = Number(process.env.ISSUE_NUMBER);
+            const { data: issue } = await github.rest.issues.get({ owner, repo, issue_number });
+            if (!issue.body?.includes(marker)) {
+              await github.rest.issues.update({
+                owner, repo, issue_number,
+                body: `${issue.body || ""}\n\n${marker}`
+              });
+            }

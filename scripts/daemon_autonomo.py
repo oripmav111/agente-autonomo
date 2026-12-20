@@ -1,7 +1,6 @@
 from __future__ import annotations
 
 import argparse
-import json
 import os
 import re
 import subprocess
@@ -10,25 +9,25 @@ import tempfile
 from dataclasses import dataclass
 from datetime import datetime, timezone
 from pathlib import Path, PurePosixPath
-from urllib.error import HTTPError, URLError
-from urllib.request import Request, urlopen
-
-
 ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from scripts.notify import send_email
+from scripts.openrouter_client import complete, redact_secrets
 
 
 TASKS_FILE = ROOT / "TAREAS.md"
 LOG_FILE = ROOT / "LOG.md"
-OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions"
-OPENROUTER_MODEL = "prime-intellect/intellect-4:free"
 MAX_PATCH_BYTES = 100_000
 MAX_COMMAND_SECONDS = 180
 MAX_OUTPUT_CHARS = 4_000
-PATCH_FILES = (ROOT / "scripts" / "daemon_autonomo.py", ROOT / "scripts" / "notify.py")
+PATCH_FILES = tuple(
+    sorted(
+        path
+        for path in (ROOT / "scripts").glob("*.py")
+        if path.is_file() and not path.is_symlink()
+    )
+)
 TASK_COMMANDS = {
     "run-tests": (sys.executable, "-m", "unittest", "discover", "-s", "tests"),
     "check-syntax": (sys.executable, "-m", "compileall", "-q", "scripts"),
@@ -45,14 +44,6 @@ class CommandResult:
     @property
     def succeeded(self) -> bool:
         return self.returncode == 0
-
-
-def redact_secrets(text: str) -> str:
-    for name in ("OPENROUTER_API_KEY", "RESEND_API_KEY"):
-        secret = os.environ.get(name)
-        if secret:
-            text = text.replace(secret, "[REDACTED]")
-    return text
 
 
 def parse_tasks(text: str) -> list[tuple[int, str]]:
@@ -86,7 +77,13 @@ def mark_task_complete(line_number: int) -> None:
 
 def safe_environment() -> dict[str, str]:
     environment = os.environ.copy()
-    for name in ("OPENROUTER_API_KEY", "RESEND_API_KEY", "RESEND_FROM_EMAIL"):
+    for name in (
+        "OPENROUTER_API_KEY",
+        "RESEND_API_KEY",
+        "RESEND_FROM_EMAIL",
+        "GITHUB_TOKEN",
+        "GH_TOKEN",
+    ):
         environment.pop(name, None)
     environment["PYTHONPYCACHEPREFIX"] = str(
         Path(tempfile.gettempdir()) / "agente-autonomo-pycache"
@@ -227,22 +224,19 @@ def validate_patch(patch: str) -> tuple[Path, ...]:
 
 
 def request_patch(task_id: str, failure_output: str) -> str:
-    api_key = os.environ.get("OPENROUTER_API_KEY")
-    if not api_key:
-        raise RuntimeError("Falta OPENROUTER_API_KEY; no se solicitó un parche.")
-
     sources = []
+    total_source_chars = 0
     for path in PATCH_FILES:
         source = path.read_text(encoding="utf-8")
         if len(source) > 30_000:
             raise RuntimeError("El código supera el límite de contexto permitido para parches.")
+        total_source_chars += len(source)
         sources.append(f"--- {path.relative_to(ROOT)} ---\n{source}")
+    if total_source_chars > 60_000:
+        raise RuntimeError("El conjunto de código supera el límite de contexto permitido.")
 
-    payload = {
-        "model": OPENROUTER_MODEL,
-        "temperature": 0,
-        "max_tokens": 4000,
-        "messages": [
+    content = complete(
+        [
             {
                 "role": "system",
                 "content": (
@@ -261,30 +255,8 @@ def request_patch(task_id: str, failure_output: str) -> str:
                 ),
             },
         ],
-    }
-    request = Request(
-        OPENROUTER_URL,
-        data=json.dumps(payload).encode("utf-8"),
-        headers={
-            "Authorization": f"Bearer {api_key}",
-            "Content-Type": "application/json",
-        },
-        method="POST",
+        max_tokens=4000,
     )
-    try:
-        with urlopen(request, timeout=60) as response:
-            response_body = response.read()
-    except HTTPError as error:
-        detail = redact_secrets(error.read().decode("utf-8", errors="replace"))
-        raise RuntimeError(f"OpenRouter respondió con HTTP {error.code}: {detail}") from error
-    except URLError as error:
-        raise RuntimeError(f"No se pudo conectar con OpenRouter: {error.reason}") from error
-
-    try:
-        result = json.loads(response_body)
-        content = result["choices"][0]["message"]["content"]
-    except (json.JSONDecodeError, KeyError, IndexError, TypeError) as error:
-        raise RuntimeError("OpenRouter devolvió una respuesta sin contenido válido.") from error
     if not isinstance(content, str) or content.strip() == "NO_SAFE_PATCH":
         raise RuntimeError("OpenRouter no propuso un parche seguro.")
     return content.strip() + "\n"
@@ -402,26 +374,11 @@ def main() -> int:
     check_ids = ["run-tests"]
     check_ids.extend(task_id for _, task_id in tasks if task_id not in check_ids)
     pending_task_lines = {task_id: line for line, task_id in tasks}
-    patch_used = False
-    patch_path = None
     failed = bool(task_parse_error)
 
     for task_id in check_ids:
         result = run_task(task_id)
         detail = result.output.strip()
-        if not result.succeeded and not args.dry_run and not patch_used:
-            patch_used = True
-            if not source_is_clean():
-                detail += "\nNo se solicitó parche porque scripts/ tiene cambios locales."
-            else:
-                try:
-                    patch = request_patch(task_id, detail)
-                    fixed, patch_message, patch_path = apply_and_verify_patch(patch, task_id)
-                    detail = patch_message
-                    result = CommandResult(task_id, 0 if fixed else 1, detail)
-                except (OSError, RuntimeError, ValueError, subprocess.SubprocessError) as error:
-                    detail += f"\nNo se aplicó ningún parche: {redact_secrets(str(error))}"
-
         reports.append(f"{task_id}: {'correcto' if result.succeeded else 'falló'}")
         if detail:
             reports.append(detail[-MAX_OUTPUT_CHARS:])
@@ -429,22 +386,13 @@ def main() -> int:
             mark_task_complete(pending_task_lines[task_id])
         failed = failed or not result.succeeded
 
-    report = build_report(reports, task_parse_error, patch_path)
+    report = build_report(reports, task_parse_error, None)
     if args.dry_run:
         print(report)
         return 1 if failed else 0
 
     append_log("\n".join(reports))
-    try:
-        email_id = send_email("Reporte diario del agente autónomo", report)
-    except RuntimeError as error:
-        message = f"No se pudo enviar el reporte: {redact_secrets(str(error))}"
-        append_log(message)
-        print(message, file=sys.stderr)
-        return 1
-
-    append_log(f"Reporte enviado mediante Resend. ID: {email_id}")
-    print(f"Reporte diario enviado. ID: {email_id}")
+    print(report)
     return 1 if failed else 0
 
 

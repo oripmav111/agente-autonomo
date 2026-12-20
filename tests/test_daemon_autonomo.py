@@ -40,6 +40,8 @@ class ParseTasksTests(unittest.TestCase):
                 "OPENROUTER_API_KEY": "openrouter-test",
                 "RESEND_API_KEY": "resend-test",
                 "RESEND_FROM_EMAIL": "agent@example.test",
+                "GITHUB_TOKEN": "github-test",
+                "GH_TOKEN": "gh-test",
                 "PATH": "/usr/bin",
             },
             clear=True,
@@ -49,6 +51,8 @@ class ParseTasksTests(unittest.TestCase):
         self.assertNotIn("OPENROUTER_API_KEY", environment)
         self.assertNotIn("RESEND_API_KEY", environment)
         self.assertNotIn("RESEND_FROM_EMAIL", environment)
+        self.assertNotIn("GITHUB_TOKEN", environment)
+        self.assertNotIn("GH_TOKEN", environment)
         self.assertEqual(environment["PATH"], "/usr/bin")
 
 

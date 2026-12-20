@@ -1,10 +1,10 @@
 # Supuestos
 
-- Se usará `openrouter/prime-intellect/intellect-4:free`, que figura con precio cero en el catálogo público de OpenRouter consultado durante la configuración. No habrá fallback a modelos de pago; si deja de estar disponible, la ejecución fallará sin seleccionar un modelo de pago.
-- La ejecución diaria de `gptme` será de solo lectura y producirá un resumen en los logs de Actions; no editará archivos ni ejecutará comandos.
-- El correo de bienvenida solo se enviará cuando una ejecución manual del workflow active explícitamente la opción `send_welcome`.
-- `RESEND_FROM_EMAIL` se configurará como variable de repositorio de GitHub Actions y debe corresponder a un remitente verificado en Resend.
-- El agente ejecutará solo las tareas predefinidas `run-tests` y `check-syntax`; no interpretará texto de tareas como comandos.
-- OpenRouter solo recibirá código de `scripts/*.py` y salida de pruebas redactada cuando una comprobación falle. No se usará fallback de pago.
-- Los parches aprobados por las pruebas quedan en el checkout temporal y como artefacto para revisión; no se confirman ni se suben automáticamente.
-- Para el reporte diario, además de los dos secretos solicitados, se requiere la variable de repositorio `RESEND_FROM_EMAIL`; la API de Resend necesita un remitente verificado.
+- Se usará `openrouter/prime-intellect/intellect-4:free`, que figura con precio cero en el catálogo público de OpenRouter consultado durante la configuración. No habrá fallback de pago.
+- Se permiten hasta tres intentos de parche por tarea fallida; cada parche debe pasar la comprobación correspondiente y un fallo revierte sus cambios.
+- Las reparaciones aprobadas se publican solo en ramas `fix/` desde GitHub Actions y nunca se mezclan automáticamente en `main`.
+- Los reportes semanales se identifican por semana ISO para evitar issues y correos duplicados en reintentos.
+- El generador de contenido produce un único borrador por solicitud; no publica ni interactúa con plataformas.
+- El workflow semanal requiere `issues: write`; el diario requiere `contents: write` únicamente para publicar ramas `fix/`.
+- `RESEND_FROM_EMAIL` se configura como variable de repositorio y debe ser un remitente verificado en Resend.
+- El correo de bienvenida solo se envía al activar explícitamente `send_welcome` en una ejecución manual.
