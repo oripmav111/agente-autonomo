@@ -7,14 +7,13 @@ import sys
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from pathlib import Path
-from urllib.error import HTTPError, URLError
 from urllib.parse import urlsplit, urlunsplit
-from urllib.request import HTTPRedirectHandler, Request, build_opener
 
 SCRIPT_ROOT = Path(__file__).resolve().parents[1]
 if str(SCRIPT_ROOT) not in sys.path:
     sys.path.insert(0, str(SCRIPT_ROOT))
 
+from scripts.http_guard import get_bytes
 from scripts.jarvis_common import append_log, assert_not_root, read_json, redact_secrets, write_json
 
 FEEDS = (
@@ -40,15 +39,6 @@ MAX_TEXT_CHARS = 2_000
 ALLOWED_HOSTS = {urlsplit(feed["url"]).hostname for feed in FEEDS}
 
 
-class SameHostRedirectHandler(HTTPRedirectHandler):
-    def redirect_request(self, request, file_pointer, code, message, headers, new_url):
-        old = urlsplit(request.full_url)
-        new = urlsplit(new_url)
-        if new.scheme != "https" or new.hostname != old.hostname:
-            raise URLError("Redirección a otro host bloqueada.")
-        return super().redirect_request(request, file_pointer, code, message, headers, new_url)
-
-
 def _strip_html(value: str) -> str:
     value = re.sub(r"<[^>]*>", " ", value)
     return re.sub(r"\s+", " ", html.unescape(value)).strip()[:MAX_TEXT_CHARS]
@@ -72,18 +62,7 @@ def fetch_feed(feed: dict) -> list[dict]:
     host = urlsplit(feed["url"]).hostname
     if host not in ALLOWED_HOSTS:
         raise ValueError("El feed no está en la lista allowlist.")
-    request = Request(
-        feed["url"],
-        headers={"User-Agent": "JarvisIncomeScout/1.0 (+https://github.com/oripmav111/agente-autonomo)"},
-    )
-    with build_opener(SameHostRedirectHandler()).open(request, timeout=20) as response:
-        if response.geturl().startswith("https://") is False:
-            raise RuntimeError(f"El feed {feed['name']} no terminó en HTTPS.")
-        if urlsplit(response.geturl()).hostname != host:
-            raise RuntimeError(f"El feed {feed['name']} redirigió a otro host.")
-        content = response.read(MAX_FEED_BYTES + 1)
-    if len(content) > MAX_FEED_BYTES:
-        raise RuntimeError(f"El feed {feed['name']} supera el límite de tamaño.")
+    content = get_bytes(feed["url"], timeout=20, max_bytes=MAX_FEED_BYTES)
     upper = content.upper()
     if b"<!DOCTYPE" in upper or b"<!ENTITY" in upper:
         raise RuntimeError(f"El feed {feed['name']} contiene declaraciones XML bloqueadas.")

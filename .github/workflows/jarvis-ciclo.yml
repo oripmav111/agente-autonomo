@@ -34,6 +34,9 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Verify immutable guardrails
+        run: python3 guardrails/check.py
+
       - name: Safe manual dry-run
         if: github.event_name == 'workflow_dispatch' && inputs.dry_run
         run: python scripts/jarvis_core.py --dry-run

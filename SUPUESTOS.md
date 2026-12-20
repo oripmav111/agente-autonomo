@@ -17,3 +17,8 @@
 - Los modelos de Gemini/Groq y sus condiciones gratuitas dependen de disponibilidad y cuenta. Sus fallbacks requieren habilitación explícita del dueño; OpenRouter solo usa un ID terminado en `:free`.
 - No se automatizan aplicaciones a empleos, contacto con empresas, publicaciones ni cobros. Las ideas producen registros/borradores, no acciones externas.
 - El estado de ciclo se guarda solo en `jarvis/state`; las ediciones fuente permanecen en `main` y requieren revisión humana.
+- Fase 0/1 crea y prueba SQLite local; las bases y archivos WAL no se versionan. Integrar persistencia entre runners requiere una fase posterior.
+- Se prioriza FTS5 con palabras clave; embeddings y sqlite-vec no se descargan ni instalan por defecto para mantener coste y dependencias en cero.
+- No se implementan escaneo/explotación activa de Bug Bounty, fallback SMTP, modelos de pago, automatizaciones de redes sociales ni keepalive externo.
+- El router de medios solo crea placeholders locales; proveedores de imagen/video no se llaman hasta verificar precio, API y aprobación.
+- La DLQ respeta un máximo de seis intentos totales; por ello usa los cinco backoffs previos (hasta 12h) y no programa un séptimo intento a 24h.

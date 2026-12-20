@@ -1,6 +1,7 @@
 # ORDEN — Controles base del proyecto
 
-La especificación funcional vigente es [ORDEN_MAESTRA_JARVIS.md](./ORDEN_MAESTRA_JARVIS.md).
+La especificación funcional vigente es [ORDEN_MAESTRA_V7.md](./ORDEN_MAESTRA_V7.md),
+con el runtime actual y guardrails de [ORDEN_MAESTRA_JARVIS.md](./ORDEN_MAESTRA_JARVIS.md).
 En caso de conflicto, se conservan siempre los límites de seguridad, coste
 cero, revisión humana y no escritura automática en `main` de ambos documentos.
 

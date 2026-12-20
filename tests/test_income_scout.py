@@ -1,23 +1,7 @@
-import io
 import unittest
 from unittest.mock import patch
 
 from scripts import income_scout
-
-
-class FakeResponse(io.BytesIO):
-    def __init__(self, content, url):
-        super().__init__(content)
-        self.url = url
-
-    def __enter__(self):
-        return self
-
-    def __exit__(self, *args):
-        self.close()
-
-    def geturl(self):
-        return self.url
 
 
 class IncomeScoutTests(unittest.TestCase):
@@ -29,9 +13,7 @@ class IncomeScoutTests(unittest.TestCase):
           <description><![CDATA[<p>Remote work</p>]]></description>
           <pubDate>Sat, 19 Dec 2026 10:00:00 GMT</pubDate>
         </item><item><title>Unsafe</title><link>javascript:alert(1)</link></item></channel></rss>"""
-        response = FakeResponse(document, income_scout.FEEDS[0]["url"])
-        with patch("scripts.income_scout.build_opener") as build_opener:
-            build_opener.return_value.open.return_value = response
+        with patch("scripts.income_scout.get_bytes", return_value=document):
             results = income_scout.fetch_feed(income_scout.FEEDS[0])
 
         self.assertEqual(len(results), 1)
@@ -40,16 +22,17 @@ class IncomeScoutTests(unittest.TestCase):
         self.assertIsNone(results[0]["payout_potential_usd"])
 
     def test_rejects_xml_entity_declarations(self):
-        response = FakeResponse(
-            b'<!DOCTYPE rss [<!ENTITY x "bad">]><rss><item><title>&x;</title></item></rss>',
-            income_scout.FEEDS[0]["url"],
-        )
+        document = b'<!DOCTYPE rss [<!ENTITY x "bad">]><rss><item><title>&x;</title></item></rss>'
         with (
-            patch("scripts.income_scout.build_opener") as build_opener,
+            patch("scripts.income_scout.get_bytes", return_value=document),
             self.assertRaisesRegex(RuntimeError, "declaraciones XML"),
         ):
-            build_opener.return_value.open.return_value = response
             income_scout.fetch_feed(income_scout.FEEDS[0])
+
+    def test_refuses_a_feed_outside_the_fixed_allowlist(self):
+        feed = dict(income_scout.FEEDS[0], url="https://attacker.example/feed")
+        with self.assertRaisesRegex(ValueError, "allowlist"):
+            income_scout.fetch_feed(feed)
 
     def test_preserves_human_roi_estimates_when_refreshing(self):
         existing = {

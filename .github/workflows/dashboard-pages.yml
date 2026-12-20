@@ -36,6 +36,9 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Verify immutable guardrails
+        run: python3 guardrails/check.py
+
       - name: Restore persisted state and render dashboard
         run: |
           python scripts/jarvis_core.py --restore-only

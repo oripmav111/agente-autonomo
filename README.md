@@ -5,7 +5,8 @@ hay cifras suficientes, procesa ideas sin ejecutar su contenido y genera
 borradores locales. No aplica a empleos, no publica, no cobra y no opera
 cuentas externas. Los USD 100/semana son una meta, no una promesa.
 
-La especificación vigente está en [ORDEN_MAESTRA_JARVIS.md](./ORDEN_MAESTRA_JARVIS.md).
+La especificación por fases está en [ORDEN_MAESTRA_V7.md](./ORDEN_MAESTRA_V7.md);
+el runtime preexistente se documenta en [ORDEN_MAESTRA_JARVIS.md](./ORDEN_MAESTRA_JARVIS.md).
 Las decisiones conservadoras y fuentes no disponibles están en
 [SUPUESTOS.md](./SUPUESTOS.md).
 
@@ -89,6 +90,12 @@ issue y enviar el correo manualmente, ejecuta **JARVIS reporte semanal** con
 ## Validación local
 
 ```bash
+python3 guardrails/check.py
+python3 scripts/init_db.py
+python3 scripts/brain.py init
+python3 scripts/brain.py stats
+python3 scripts/brain.py remember --type observacion --text "Prueba local"
+python3 scripts/brain.py recall --text "Prueba local"
 python3 -m unittest discover -s tests -v
 python3 scripts/jarvis_core.py --dry-run
 python3 scripts/model_router.py --dry-run
@@ -98,4 +105,9 @@ python3 scripts/doctor_agent.py --dry-run
 python3 scripts/dashboard_agent.py --dry-run
 ```
 
-Los modos de prueba no contactan servicios ni persisten cambios.
+Los comandos `remember` escriben memoria solo en SQLite local; los modos
+`--dry-run` no contactan servicios ni persisten cambios. Las bases SQLite y WAL
+locales están excluidas de Git; su persistencia entre runners se
+integrará en una fase posterior. Brain usa FTS5; no descarga modelos ni instala
+dependencias vectoriales. Para consolidación con modelo se requiere el flag
+explícito `--use-model` y un proveedor gratuito habilitado.
