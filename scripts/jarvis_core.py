@@ -210,6 +210,30 @@ def _collect_state(destination: Path) -> list[str]:
     return sorted(set(copied))
 
 
+def _send_cycle_notifications(providers: list[str]) -> dict:
+    if not os.environ.get("RESEND_API_KEY") or not os.environ.get("RESEND_FROM_EMAIL"):
+        reason = "Falta RESEND_API_KEY o RESEND_FROM_EMAIL; reporte omitido."
+        append_log("Core notificación: pendiente; configura Resend para habilitar correo.")
+        return {"sent": False, "reason": reason}
+    outcomes = {}
+    try:
+        if not providers:
+            outcomes["urgent"] = notificar.send_notification(
+                "emergency",
+                "Ningún proveedor de modelo de coste cero está habilitado; configura y verifica una clave gratuita.",
+            )
+        outcomes["notification"] = notificar.send_notification(
+            "daily",
+            "Ciclo completado; ROI y borradores se muestran como estimaciones pendientes de revisión.",
+        )
+    except (OSError, RuntimeError, ValueError) as error:
+        safe_message = redact_secrets(str(error))
+        outcomes["notification"] = {"error": safe_message[:300]}
+        outcomes["error"] = f"notification: {safe_message[:200]}"
+        append_log(f"Core notificación: {safe_message[:300]}")
+    return outcomes
+
+
 def publish_state_branch() -> dict:
     if os.environ.get("GITHUB_ACTIONS") != "true":
         return {"published": False, "reason": "Fuera de GitHub Actions."}
@@ -426,21 +450,15 @@ def run_cycle(*, dry_run: bool = False, skip_notification: bool = False) -> dict
         append_log(f"Core dashboard: {safe_message[:300]}")
 
     if not skip_notification:
-        try:
-            if not providers:
-                outcomes["urgent"] = notificar.send_notification(
-                    "emergency",
-                    "Ningún proveedor de modelo de coste cero está habilitado; configura y verifica una clave gratuita.",
-                )
-            outcomes["notification"] = notificar.send_notification(
-                "daily",
-                "Ciclo completado; ROI y borradores se muestran como estimaciones pendientes de revisión.",
-            )
-        except (OSError, RuntimeError, ValueError) as error:
-            safe_message = redact_secrets(str(error))
-            outcomes["notification"] = {"error": safe_message[:300]}
-            errors.append(f"notification: {safe_message[:200]}")
-            append_log(f"Core notificación: {safe_message[:300]}")
+        notification = _send_cycle_notifications(providers)
+        outcomes["notification"] = notification.get(
+            "notification",
+            {"sent": notification.get("sent", False), "reason": notification.get("reason", "")},
+        )
+        if "urgent" in notification:
+            outcomes["urgent"] = notification["urgent"]
+        if "error" in notification:
+            errors.append(notification["error"])
 
     try:
         outcomes["publish"] = publish_state_branch()

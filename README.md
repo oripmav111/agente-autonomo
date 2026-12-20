@@ -45,7 +45,8 @@ puede publicar estado allowlisted en `jarvis/state`; las reparaciones van a
 
 ## Workflows
 
-- `jarvis-ciclo.yml`: cada 4 horas y manual; procesa ideas, oportunidades,
+- `jarvis-ciclo.yml`: cada 4 horas, por `repository_dispatch` (`jarvis-tick`)
+  y manual; procesa ideas, oportunidades,
   puntuación, un borrador limitado, dashboard, notificación y estado.
 - `doctor-reparacion.yml`: diario; restaura estado, ejecuta pruebas, intenta
   hasta tres reparaciones y publica solo estado allowlisted en `jarvis/state`;
@@ -85,7 +86,13 @@ observaciones humanas; no se ejecutan scans ni pruebas.
    habilitado en Settings → Pages con fuente GitHub Actions. En ejecución
    manual, `publish` debe ser `true`.
 4. El correo real requiere `RESEND_API_KEY` y `RESEND_FROM_EMAIL`. Si no están,
-   la ejecución registra el bloqueo sin enviar solicitudes externas.
+   la ejecución omite correo, registra el motivo y continúa.
+
+El modelo OpenRouter usa por defecto `prime-intellect/intellect-4:free`; añade
+`OPENROUTER_API_KEY` como GitHub Secret para habilitarlo. El router rechaza
+modelos OpenRouter que no terminen en `:free`. Otros proveedores solo se
+habilitan cuando su cuenta tiene gratuidad comprobada y su variable
+`*_FREE_TIER_CONFIRMED` está en `true`.
 
 El workflow semanal permite un `dry_run=true` predeterminado. Para crear el
 issue y enviar el correo manualmente, ejecuta **JARVIS reporte semanal** con
