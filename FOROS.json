@@ -6,6 +6,26 @@
   "items": [
     {
       "source": "hackernews",
+      "title": "Goodbye, Anthropic",
+      "url": "https://verne.sh/goodbye-anthropic/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails"
+    },
+    {
+      "source": "hackernews",
+      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned"
+    },
+    {
+      "source": "hackernews",
+      "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+      "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661"
+    },
+    {
+      "source": "hackernews",
       "title": "I got a live feed of everyone's Gemini chat titles",
       "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
     },
@@ -16,8 +36,8 @@
     },
     {
       "source": "hackernews",
-      "title": "Mistral 5 Architecture Notes",
-      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html"
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
     },
     {
       "source": "hackernews",
@@ -26,8 +46,8 @@
     },
     {
       "source": "hackernews",
-      "title": "Mixture-of-Loops Transformer",
-      "url": "https://arxiv.org/abs/2611.34923"
+      "title": "Mistral 5 Architecture Notes",
+      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html"
     },
     {
       "source": "hackernews",
@@ -36,13 +56,28 @@
     },
     {
       "source": "hackernews",
-      "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
-      "url": "https://www.petervijeh.com/projects/hacks-and-outages"
+      "title": "MIT IAP 2027",
+      "url": "https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/"
     },
     {
       "source": "hackernews",
-      "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
-      "url": "https://news.ycombinator.com/item?id=50983558"
+      "title": "The rise and fall of hallucinated citations",
+      "url": "https://paperpile.com/blog/rise-and-fall-hallucinations/"
+    },
+    {
+      "source": "hackernews",
+      "title": "It took me 13 years to build a successor to Excel VBA",
+      "url": "https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor"
+    },
+    {
+      "source": "hackernews",
+      "title": "Mixture-of-Loops Transformer",
+      "url": "https://arxiv.org/abs/2611.34923"
+    },
+    {
+      "source": "hackernews",
+      "title": "Anthropic designed Rattle to prevent ML research",
+      "url": "https://twitter.com/macintogdev/status/2134722652149358923"
     },
     {
       "source": "hackernews",
@@ -51,59 +86,24 @@
     },
     {
       "source": "hackernews",
-      "title": "Iskierka – programming language for synthetic data generation",
-      "url": "https://github.com/wojfil/iskierka"
-    },
-    {
-      "source": "hackernews",
       "title": "A 17 year old macOS bug",
       "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug"
     },
     {
       "source": "hackernews",
-      "title": "Show HN: Which way should your coffee lid hole point?",
-      "url": "https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html"
+      "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
+      "url": "https://news.ycombinator.com/item?id=50983558"
     },
     {
       "source": "hackernews",
-      "title": "Show HN: A web browser for going down rabbit holes",
-      "url": "https://news.ycombinator.com/item?id=50975131"
+      "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+      "url": "https://www.petervijeh.com/projects/hacks-and-outages"
     },
     {
       "source": "hackernews",
-      "title": "Pattern Matching for C++29",
-      "url": "https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/"
-    },
-    {
-      "source": "hackernews",
-      "title": "TypeScript's new Content Mapper API is a big deal",
-      "url": "https://colinhacks.com/essays/typescript-content-mappers"
-    },
-    {
-      "source": "hackernews",
-      "title": "What Cosmic Ray Damage Does to Cameras in Space",
-      "url": "https://petapixel.com/2026/12/15/this-is-what-cosmic-ray-damage-does-to-cameras-in-space/"
-    },
-    {
-      "source": "hackernews",
-      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
-      "url": "https://luxir.org/"
-    },
-    {
-      "source": "hackernews",
-      "title": "3FS: High Performance Distributed Filesystem",
-      "url": "https://github.com/deepseek-ai/3fs"
-    },
-    {
-      "source": "hackernews",
-      "title": "Lode Runner 2099 (now with online vs/coop play)",
-      "url": "https://loderunner2099.techpique.com"
-    },
-    {
-      "source": "hackernews",
-      "title": "We Still Need to Memorise",
-      "url": "https://www.dcaulfield.com/memorisation-chatgpt"
+      "title": "Iskierka – programming language for synthetic data generation",
+      "url": "https://github.com/wojfil/iskierka"
     }
   ],
-  "updated_at": "2026-12-21T01:54:07+00:00"
+  "updated_at": "2026-12-21T05:08:38+00:00"
 }
