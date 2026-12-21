@@ -22,7 +22,31 @@
       "channel": "social-borrador",
       "published": false,
       "status": "PENDIENTE_APROBACION",
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer"
+    },
+    {
+      "channel": "social-borrador",
+      "published": false,
+      "status": "PENDIENTE_APROBACION",
       "title": "A 17 year old macOS bug"
+    },
+    {
+      "channel": "social-borrador",
+      "published": false,
+      "status": "PENDIENTE_APROBACION",
+      "title": "A Protein-Folding Expert Would Like a Word with Mathematicians"
+    },
+    {
+      "channel": "social-borrador",
+      "published": false,
+      "status": "PENDIENTE_APROBACION",
+      "title": "A shallow dive into formal verification"
+    },
+    {
+      "channel": "social-borrador",
+      "published": false,
+      "status": "PENDIENTE_APROBACION",
+      "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation"
     },
     {
       "channel": "social-borrador",
@@ -35,30 +59,6 @@
       "published": false,
       "status": "PENDIENTE_APROBACION",
       "title": "Anthropic designed Rattle to prevent ML research"
-    },
-    {
-      "channel": "social-borrador",
-      "published": false,
-      "status": "PENDIENTE_APROBACION",
-      "title": "Anthropic to block Claude from being used to pretrain new AI models"
-    },
-    {
-      "channel": "social-borrador",
-      "published": false,
-      "status": "PENDIENTE_APROBACION",
-      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography"
-    },
-    {
-      "channel": "social-borrador",
-      "published": false,
-      "status": "PENDIENTE_APROBACION",
-      "title": "Anthropic's developer backlash has officially broken a GitHub record"
-    },
-    {
-      "channel": "social-borrador",
-      "published": false,
-      "status": "PENDIENTE_APROBACION",
-      "title": "Ask HN: Future of AI?"
     }
   ]
 }
