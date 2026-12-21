@@ -11,6 +11,11 @@
     },
     {
       "source": "hackernews",
+      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+      "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens"
+    },
+    {
+      "source": "hackernews",
       "title": "Mistral 5 Architecture Notes",
       "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html"
     },
@@ -18,6 +23,26 @@
       "source": "hackernews",
       "title": "Ask HN: What are your predictions for 2027?",
       "url": "https://news.ycombinator.com/item?id=50977627"
+    },
+    {
+      "source": "hackernews",
+      "title": "Mixture-of-Loops Transformer",
+      "url": "https://arxiv.org/abs/2611.34923"
+    },
+    {
+      "source": "hackernews",
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "url": "https://twitter.com/hanoverr56/status/2134663585133412667"
+    },
+    {
+      "source": "hackernews",
+      "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+      "url": "https://www.petervijeh.com/projects/hacks-and-outages"
+    },
+    {
+      "source": "hackernews",
+      "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
+      "url": "https://news.ycombinator.com/item?id=50983558"
     },
     {
       "source": "hackernews",
@@ -36,28 +61,18 @@
     },
     {
       "source": "hackernews",
+      "title": "Show HN: Which way should your coffee lid hole point?",
+      "url": "https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html"
+    },
+    {
+      "source": "hackernews",
       "title": "Show HN: A web browser for going down rabbit holes",
       "url": "https://news.ycombinator.com/item?id=50975131"
     },
     {
       "source": "hackernews",
-      "title": "3FS: High Performance Distributed Filesystem",
-      "url": "https://github.com/deepseek-ai/3fs"
-    },
-    {
-      "source": "hackernews",
-      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
-      "url": "https://luxir.org/"
-    },
-    {
-      "source": "hackernews",
-      "title": "What models do when humanity disappears",
-      "url": "https://octopus-os.si/experiments/silent-earth/"
-    },
-    {
-      "source": "hackernews",
-      "title": "What Cosmic Ray Damage Does to Cameras in Space",
-      "url": "https://petapixel.com/2026/12/15/this-is-what-cosmic-ray-damage-does-to-cameras-in-space/"
+      "title": "Pattern Matching for C++29",
+      "url": "https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/"
     },
     {
       "source": "hackernews",
@@ -66,44 +81,29 @@
     },
     {
       "source": "hackernews",
+      "title": "What Cosmic Ray Damage Does to Cameras in Space",
+      "url": "https://petapixel.com/2026/12/15/this-is-what-cosmic-ray-damage-does-to-cameras-in-space/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+      "url": "https://luxir.org/"
+    },
+    {
+      "source": "hackernews",
+      "title": "3FS: High Performance Distributed Filesystem",
+      "url": "https://github.com/deepseek-ai/3fs"
+    },
+    {
+      "source": "hackernews",
       "title": "Lode Runner 2099 (now with online vs/coop play)",
       "url": "https://loderunner2099.techpique.com"
     },
     {
       "source": "hackernews",
-      "title": "Block Anthropic traffic from your websites",
-      "url": "https://github.com/LEXUGE/robotic"
-    },
-    {
-      "source": "hackernews",
-      "title": "Rome: Rise and Fall – A new C64 strategy game",
-      "url": "https://windigoproductions.itch.io/rome-rise-and-fall"
-    },
-    {
-      "source": "hackernews",
       "title": "We Still Need to Memorise",
       "url": "https://www.dcaulfield.com/memorisation-chatgpt"
-    },
-    {
-      "source": "hackernews",
-      "title": "40C3 – Schedule Calendar",
-      "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/"
-    },
-    {
-      "source": "hackernews",
-      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
-      "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf"
-    },
-    {
-      "source": "hackernews",
-      "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
-      "url": "https://mightycamera.com/pro"
-    },
-    {
-      "source": "hackernews",
-      "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
-      "url": "https://www.youtube.com/watch?v=t78lDbjub_c"
     }
   ],
-  "updated_at": "2026-12-20T23:18:53+00:00"
+  "updated_at": "2026-12-21T01:54:07+00:00"
 }

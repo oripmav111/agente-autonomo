@@ -34,6 +34,24 @@
       "channel": "social-borrador",
       "published": false,
       "status": "PENDIENTE_APROBACION",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models"
+    },
+    {
+      "channel": "social-borrador",
+      "published": false,
+      "status": "PENDIENTE_APROBACION",
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography"
+    },
+    {
+      "channel": "social-borrador",
+      "published": false,
+      "status": "PENDIENTE_APROBACION",
+      "title": "Anthropic's developer backlash has officially broken a GitHub record"
+    },
+    {
+      "channel": "social-borrador",
+      "published": false,
+      "status": "PENDIENTE_APROBACION",
       "title": "Ask HN: Future of AI?"
     },
     {
@@ -41,24 +59,6 @@
       "published": false,
       "status": "PENDIENTE_APROBACION",
       "title": "Ask HN: What are your predictions for 2027?"
-    },
-    {
-      "channel": "social-borrador",
-      "published": false,
-      "status": "PENDIENTE_APROBACION",
-      "title": "Battle of Kadesh"
-    },
-    {
-      "channel": "social-borrador",
-      "published": false,
-      "status": "PENDIENTE_APROBACION",
-      "title": "Block Anthropic traffic from your websites"
-    },
-    {
-      "channel": "social-borrador",
-      "published": false,
-      "status": "PENDIENTE_APROBACION",
-      "title": "Cloudflare blocks users who try to avoid being fingerprinted"
     }
   ]
 }
