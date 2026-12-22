@@ -4,6 +4,12 @@
       "channel": "social-borrador",
       "published": false,
       "status": "PENDIENTE_APROBACION",
+      "title": "\"I can't give you that tokenizer\""
+    },
+    {
+      "channel": "social-borrador",
+      "published": false,
+      "status": "PENDIENTE_APROBACION",
       "title": "'Strict liability': The legal standard states are using to try to rein in AI"
     },
     {
@@ -34,31 +40,25 @@
       "channel": "social-borrador",
       "published": false,
       "status": "PENDIENTE_APROBACION",
+      "title": "A Little Gift: Inboxctl"
+    },
+    {
+      "channel": "social-borrador",
+      "published": false,
+      "status": "PENDIENTE_APROBACION",
       "title": "A cheating scandal at the world stone skimming championship"
     },
     {
       "channel": "social-borrador",
       "published": false,
       "status": "PENDIENTE_APROBACION",
+      "title": "A map of almost 40k places in the US that have been renamed"
+    },
+    {
+      "channel": "social-borrador",
+      "published": false,
+      "status": "PENDIENTE_APROBACION",
       "title": "A protein-folding expert would like a word with mathematicians"
-    },
-    {
-      "channel": "social-borrador",
-      "published": false,
-      "status": "PENDIENTE_APROBACION",
-      "title": "A shallow dive into formal verification"
-    },
-    {
-      "channel": "social-borrador",
-      "published": false,
-      "status": "PENDIENTE_APROBACION",
-      "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation"
-    },
-    {
-      "channel": "social-borrador",
-      "published": false,
-      "status": "PENDIENTE_APROBACION",
-      "title": "An Unneccessary Number of Alphas"
     }
   ]
 }
