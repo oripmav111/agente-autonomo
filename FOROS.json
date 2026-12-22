@@ -6,23 +6,78 @@
   "items": [
     {
       "source": "hackernews",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+      "url": "https://www.garygitton.com/notes/rattle-lineage-audit"
+    },
+    {
+      "source": "hackernews",
+      "title": "Cyberattack Forces Japan's Suntory to Halt Alcohol, Food Shipments",
+      "url": "https://japannews.yomiuri.co.jp/business/companies/20261211-363556/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Endometriosis: A cancer-like phenomenon",
+      "url": "https://www.intechopen.com/chapters/1241764"
+    },
+    {
+      "source": "hackernews",
       "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
       "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27"
     },
     {
       "source": "hackernews",
-      "title": "\"I can't give you that tokenizer\"",
-      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1"
+      "title": "Ask HN: Are you going to stop using Claude at work?",
+      "url": "https://news.ycombinator.com/item?id=51010756"
     },
     {
       "source": "hackernews",
-      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-      "url": "https://news.ycombinator.com/item?id=51004044"
+      "title": "Bosch launches official heat pump APIs for local and remote access",
+      "url": "https://developer.bosch-homecomfortgroup.com/"
     },
     {
       "source": "hackernews",
-      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/"
+      "title": "Linux on Apple Silicon M1-M6",
+      "url": "https://aurorasilicon.org/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Claude Opus 5.6 requires data retention by default",
+      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention"
+    },
+    {
+      "source": "hackernews",
+      "title": "Ruby 4.1 is the most memory efficient version of Ruby",
+      "url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/"
+    },
+    {
+      "source": "hackernews",
+      "title": "You probably want to train your own decision model",
+      "url": "https://www.gradiated.com/library/train-your-own-decision-model/"
+    },
+    {
+      "source": "hackernews",
+      "title": "W3C Security incident of 19–20 December 2026",
+      "url": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/"
+    },
+    {
+      "source": "hackernews",
+      "title": "OpenWrt 25.12.7 fixes critical vulnerability",
+      "url": "https://lwn.net/Articles/1115634/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown",
+      "url": "https://github.com/mr-karan/paraph"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Native macOS Immich App",
+      "url": "https://semblense.ricobeck.de"
     },
     {
       "source": "hackernews",
@@ -31,33 +86,13 @@
     },
     {
       "source": "hackernews",
-      "title": "Kimi K3.2 Flash",
-      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+      "title": "Quantifier Elimination",
+      "url": "https://www.strandmark.net/noquant.html"
     },
     {
       "source": "hackernews",
-      "title": "I'm canceling my Anthropic Max subscription",
-      "url": "https://news.ycombinator.com/item?id=51002983"
-    },
-    {
-      "source": "hackernews",
-      "title": "Opus 5.6 and Sonnet 5.6",
-      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
-    },
-    {
-      "source": "hackernews",
-      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
-    },
-    {
-      "source": "hackernews",
-      "title": "Upload your agent logs to accelerate open-source LLM research",
-      "url": "https://commontraces.org/"
-    },
-    {
-      "source": "hackernews",
-      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
-      "url": "https://news.ycombinator.com/item?id=51000903"
+      "title": "Typeface choice affects how quickly, accurately drivers read in-car screens",
+      "url": "https://www.ucf.edu/news/typeface-choice-affects-how-quickly-accurately-drivers-read-in-car-screens/"
     },
     {
       "source": "hackernews",
@@ -66,44 +101,9 @@
     },
     {
       "source": "hackernews",
-      "title": "A simple shot shows promise to reverse osteoarthritis within weeks",
-      "url": "https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks"
-    },
-    {
-      "source": "hackernews",
-      "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
-      "url": "https://sparcero.com/apis/eu-uk-exchanges/"
-    },
-    {
-      "source": "hackernews",
-      "title": "I'm in Love with the Logo",
-      "url": "https://hitogata.neocities.org/Logo"
-    },
-    {
-      "source": "hackernews",
-      "title": "Pi Roam",
-      "url": "https://pi.dev/roam"
-    },
-    {
-      "source": "hackernews",
-      "title": "A Little Gift: Inboxctl",
-      "url": "https://xlii.space/eng/little-gift-inboxctl/"
-    },
-    {
-      "source": "hackernews",
-      "title": "ASML Statement on Match Act",
-      "url": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act"
-    },
-    {
-      "source": "hackernews",
-      "title": "Google Antigravity on Android and iOS",
-      "url": "https://antigravity.google/blog/antigravity-mobile/"
-    },
-    {
-      "source": "hackernews",
-      "title": "A map of almost 40k places in the US that have been renamed",
-      "url": "https://www.beautifulpublicdata.com/places-renamed/"
+      "title": "“I can't give you that tokenizer”",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1"
     }
   ],
-  "updated_at": "2026-12-22T11:17:26+00:00"
+  "updated_at": "2026-12-22T19:05:18+00:00"
 }

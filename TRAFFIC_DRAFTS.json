@@ -4,12 +4,6 @@
       "channel": "social-borrador",
       "published": false,
       "status": "PENDIENTE_APROBACION",
-      "title": "\"I can't give you that tokenizer\""
-    },
-    {
-      "channel": "social-borrador",
-      "published": false,
-      "status": "PENDIENTE_APROBACION",
       "title": "'Strict liability': The legal standard states are using to try to rein in AI"
     },
     {
@@ -35,6 +29,12 @@
       "published": false,
       "status": "PENDIENTE_APROBACION",
       "title": "A 17 year old macOS bug"
+    },
+    {
+      "channel": "social-borrador",
+      "published": false,
+      "status": "PENDIENTE_APROBACION",
+      "title": "A Language Model Built by Hand"
     },
     {
       "channel": "social-borrador",
