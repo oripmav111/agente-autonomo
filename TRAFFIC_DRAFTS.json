@@ -34,7 +34,13 @@
       "channel": "social-borrador",
       "published": false,
       "status": "PENDIENTE_APROBACION",
-      "title": "A Protein-Folding Expert Would Like a Word with Mathematicians"
+      "title": "A cheating scandal at the world stone skimming championship"
+    },
+    {
+      "channel": "social-borrador",
+      "published": false,
+      "status": "PENDIENTE_APROBACION",
+      "title": "A protein-folding expert would like a word with mathematicians"
     },
     {
       "channel": "social-borrador",
@@ -53,12 +59,6 @@
       "published": false,
       "status": "PENDIENTE_APROBACION",
       "title": "An Unneccessary Number of Alphas"
-    },
-    {
-      "channel": "social-borrador",
-      "published": false,
-      "status": "PENDIENTE_APROBACION",
-      "title": "Anthropic designed Rattle to prevent ML research"
     }
   ]
 }
