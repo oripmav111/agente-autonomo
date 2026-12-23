@@ -28,6 +28,12 @@
       "channel": "social-borrador",
       "published": false,
       "status": "PENDIENTE_APROBACION",
+      "title": "500 Days and Counting: No Human or AI Has Collected Our $10k Security Bounty Yet"
+    },
+    {
+      "channel": "social-borrador",
+      "published": false,
+      "status": "PENDIENTE_APROBACION",
       "title": "A 17 year old macOS bug"
     },
     {
@@ -53,12 +59,6 @@
       "published": false,
       "status": "PENDIENTE_APROBACION",
       "title": "A map of almost 40k places in the US that have been renamed"
-    },
-    {
-      "channel": "social-borrador",
-      "published": false,
-      "status": "PENDIENTE_APROBACION",
-      "title": "A protein-folding expert would like a word with mathematicians"
     }
   ]
 }
