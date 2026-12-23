@@ -6,18 +6,18 @@
   "items": [
     {
       "source": "hackernews",
+      "title": "Moonshot Kimi 3.2 Flash",
+      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart"
+    },
+    {
+      "source": "hackernews",
+      "title": "Tell HN: Claude Is Stopping My Everything",
+      "url": "https://news.ycombinator.com/item?id=51019938"
+    },
+    {
+      "source": "hackernews",
       "title": "Starship Caught",
       "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt"
-    },
-    {
-      "source": "hackernews",
-      "title": "OpenRouter Introduces \"Verified ZDR\"",
-      "url": "https://openrouter.ai/blog/announcements/verified-zdr/"
-    },
-    {
-      "source": "hackernews",
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "url": "https://mistral.ai/news/mistral-discovery/"
     },
     {
       "source": "hackernews",
@@ -26,13 +26,43 @@
     },
     {
       "source": "hackernews",
-      "title": "I do not consent to be governed by AI corporations",
-      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/"
+      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8"
     },
     {
       "source": "hackernews",
-      "title": "New York governor vetoes threat to the open web",
-      "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web"
+      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "url": "https://news.ycombinator.com/item?id=51020354"
+    },
+    {
+      "source": "hackernews",
+      "title": "The PhD System in Mathematics",
+      "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Microsoft's 1.4B Buildings",
+      "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html"
+    },
+    {
+      "source": "hackernews",
+      "title": "Baldur's Gate II",
+      "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Using GitHub from IPv6-only hosts",
+      "url": "https://bitblueten.de/posts/2026-01-24-github-ipv6/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Verified ZDR",
+      "url": "https://openrouter.ai/blog/announcements/verified-zdr/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "url": "https://news.ycombinator.com/item?id=51016411"
     },
     {
       "source": "hackernews",
@@ -41,69 +71,39 @@
     },
     {
       "source": "hackernews",
-      "title": "The Blood programming language",
-      "url": "https://github.com/anomalyco/blood"
-    },
-    {
-      "source": "hackernews",
       "title": "Google got Gemini back to the frontier",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/"
     },
     {
       "source": "hackernews",
-      "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
-      "url": "https://tellviolet.com/"
+      "title": "Targeted model compression leads to compute multipliers",
+      "url": "https://www.doubleai.com/research/compression-and-mechanistic-intervention"
     },
     {
       "source": "hackernews",
-      "title": "A woman who mapped the moon",
-      "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/"
+      "title": "New York governor vetoes threat to the open web",
+      "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web"
     },
     {
       "source": "hackernews",
-      "title": "Linux on Apple Silicon M1-M6",
-      "url": "https://aurorasilicon.org/"
+      "title": "Happy Birthday, London Underground",
+      "url": "https://plus.maths.org/happy-birthday-london-underground"
     },
     {
       "source": "hackernews",
-      "title": "I love you, William Morris",
-      "url": "https://www.deadlanguagesociety.com/p/i-love-you-william-morris"
+      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
     },
     {
       "source": "hackernews",
-      "title": "An update on OpenAI's approach to safety cases",
-      "url": "https://openai.com/index/openai-safety-cases-update/"
+      "title": "The bitter lesson is still upon us",
+      "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/"
     },
     {
       "source": "hackernews",
-      "title": "Ask HN: Best book you read in 2026?",
-      "url": "https://news.ycombinator.com/item?id=51008021"
-    },
-    {
-      "source": "hackernews",
-      "title": "Anthropic's Crypto-Notes",
-      "url": "https://github.com/anthropics/crypto-notes"
-    },
-    {
-      "source": "hackernews",
-      "title": "Endometriosis: A cancer-like phenomenon",
-      "url": "https://www.intechopen.com/chapters/1241764"
-    },
-    {
-      "source": "hackernews",
-      "title": "My challenge to everyone making TLA+ model checkers",
-      "url": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/"
-    },
-    {
-      "source": "hackernews",
-      "title": "Melbourne, One Tram Stop at a Time",
-      "url": "https://teddyaryono.dev/melbourne-one-tram-stop-at-a-time/"
-    },
-    {
-      "source": "hackernews",
-      "title": "Forgejo source repository compromised by disgruntled contributor",
-      "url": "https://social.anoxinon.de/@Codeberg/117831508891479730"
+      "title": "WebAssembly components define a canonical ABI for cross-language values",
+      "url": "https://github.com/WebAssembly/component-model/blob/main/design/mvp/CanonicalABI.md"
     }
   ],
-  "updated_at": "2026-12-23T00:19:10+00:00"
+  "updated_at": "2026-12-23T11:20:20+00:00"
 }

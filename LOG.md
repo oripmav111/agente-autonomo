@@ -103,3 +103,15 @@
 - 2026-12-23T00:19:10+00:00: Stripe: configuración preparada sin claves ni cobro automático.
 - 2026-12-23T00:19:10+00:00: Core notificación: pendiente; configura Resend para habilitar correo.
 - 2026-12-23T09:19:17+00:00: Doctor: pruebas pasaron; no se requirió reparación.
+- 2026-12-23T11:20:20+00:00: Foros: 20 observaciones publicas; 2 error(es).
+- 2026-12-23T11:20:20+00:00: Scoring: 0 oportunidad(es) puntuadas; 200 requieren estimaciones humanas.
+- 2026-12-23T11:20:20+00:00: SEO: sitio estático local actualizado; no publicado.
+- 2026-12-23T11:20:20+00:00: Tráfico: 10 borradores locales; publicación deshabilitada.
+- 2026-12-23T11:20:20+00:00: Leads: 12 borradores locales; ninguna propuesta enviada.
+- 2026-12-23T11:20:20+00:00: Conversión propia: cycle; sin analítica externa.
+- 2026-12-23T11:20:20+00:00: A/B: variantes locales creadas; ninguna publicación.
+- 2026-12-23T11:20:20+00:00: Cobro: activación bloqueada; no existe proveedor ni enlace.
+- 2026-12-23T11:20:20+00:00: Ingresos: 0.00 USD verificados.
+- 2026-12-23T11:20:20+00:00: Tesorería: propuesta $0; ningún gasto ni proveedor pago.
+- 2026-12-23T11:20:20+00:00: Stripe: configuración preparada sin claves ni cobro automático.
+- 2026-12-23T11:20:20+00:00: Core notificación: pendiente; configura Resend para habilitar correo.
