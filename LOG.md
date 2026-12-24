@@ -139,3 +139,4 @@
 - 2026-12-24T00:08:27+00:00: Tesorería: propuesta $0; ningún gasto ni proveedor pago.
 - 2026-12-24T00:08:27+00:00: Stripe: configuración preparada sin claves ni cobro automático.
 - 2026-12-24T00:08:27+00:00: Core notificación: pendiente; configura Resend para habilitar correo.
+- 2026-12-24T09:36:19+00:00: Doctor: pruebas pasaron; no se requirió reparación.
