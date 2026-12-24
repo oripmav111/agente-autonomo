@@ -3,5 +3,5 @@
 Puntuación ROI = pago potencial × probabilidad / (horas × factor de riesgo).
 Los valores son estimaciones manuales; no equivalen a ingresos realizados.
 
-- `remote-software-work`: **ACTIVA**; ciclos sin tracción: 12; tracción registrada: 0.
+- `remote-software-work`: **ACTIVA**; ciclos sin tracción: 13; tracción registrada: 0.
 - `digital-product-ideas`: **INACTIVA**; ciclos sin tracción: 0; tracción registrada: 0.
