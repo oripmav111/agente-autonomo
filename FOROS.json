@@ -11,8 +11,18 @@
     },
     {
       "source": "hackernews",
+      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+      "url": "https://twitter.com/wufang40615703/status/2136311263143874671"
+    },
+    {
+      "source": "hackernews",
       "title": "Getting Started with Open Models",
       "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0"
+    },
+    {
+      "source": "hackernews",
+      "title": "What's New in Ruby 4.1",
+      "url": "https://nithinbekal.com/posts/ruby-4-1/"
     },
     {
       "source": "hackernews",
@@ -26,23 +36,13 @@
     },
     {
       "source": "hackernews",
-      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/"
+      "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
+      "url": "https://regolith-desktop.com/"
     },
     {
       "source": "hackernews",
-      "title": "Ombrine – a web browser written from scratch in Go",
-      "url": "https://github.com/ombrine/ombrine"
-    },
-    {
-      "source": "hackernews",
-      "title": "Roc is sans-io",
-      "url": "https://arjunbajaj.com/roc-is-sans-io/"
-    },
-    {
-      "source": "hackernews",
-      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
-      "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records"
+      "title": "Tell HN: Merry Christmas",
+      "url": "https://news.ycombinator.com/item?id=51039205"
     },
     {
       "source": "hackernews",
@@ -51,43 +51,23 @@
     },
     {
       "source": "hackernews",
-      "title": "The hard problem of consciousness doesn't correlate with anything",
-      "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness"
+      "title": "Evenlab, a new color space",
+      "url": "https://meetevenlab.vercel.app/"
     },
     {
       "source": "hackernews",
-      "title": "Show HN: Say Sans – see how English sounds",
-      "url": "https://adam.am/saysans/"
+      "title": "Zerotier Data Security Incident",
+      "url": "https://status.zerotier.com/posts/details/PEAUZTB"
     },
     {
       "source": "hackernews",
-      "title": "An Ode to Header Files",
-      "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html"
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/"
     },
     {
       "source": "hackernews",
-      "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
-      "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html"
-    },
-    {
-      "source": "hackernews",
-      "title": "Cutting files is a broken abstraction",
-      "url": "https://whynothugo.nl/journal/2026/10/04/cutting-files-is-a-broken-abstraction/"
-    },
-    {
-      "source": "hackernews",
-      "title": "I spent three months investigating Pangram's false positives",
-      "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/"
-    },
-    {
-      "source": "hackernews",
-      "title": "I built a live commentator for my kids' table hockey game",
-      "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/"
-    },
-    {
-      "source": "hackernews",
-      "title": "The IBM mainframe: How it runs and why it survives (2023)",
-      "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/"
+      "title": "CollectWise (YC F24) Is Hiring",
+      "url": "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure"
     },
     {
       "source": "hackernews",
@@ -96,14 +76,34 @@
     },
     {
       "source": "hackernews",
-      "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
-      "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/"
+      "title": "Anacron was backdoored, what now",
+      "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/"
     },
     {
       "source": "hackernews",
-      "title": "Validating UTF-8 and UTF-16 at SIMD speed with rogue-unit",
-      "url": "https://www.yagiz.co/validating-utf8-and-utf16-with-rogue-unit"
+      "title": "The hard problem of consciousness doesn't correlate with anything",
+      "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness"
+    },
+    {
+      "source": "hackernews",
+      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+      "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records"
+    },
+    {
+      "source": "hackernews",
+      "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
+      "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html"
+    },
+    {
+      "source": "hackernews",
+      "title": "The IBM mainframe: How it runs and why it survives (2023)",
+      "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Roc is sans-io",
+      "url": "https://arjunbajaj.com/roc-is-sans-io/"
     }
   ],
-  "updated_at": "2026-12-25T00:01:50+00:00"
+  "updated_at": "2026-12-25T11:26:18+00:00"
 }
