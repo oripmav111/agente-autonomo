@@ -6,13 +6,63 @@
   "items": [
     {
       "source": "hackernews",
-      "title": "Found a backdoor on my NixOS laptop",
-      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793"
+      "title": "Freenet 1.0",
+      "url": "https://freenet.org/about/news/freenet-1-0/"
     },
     {
       "source": "hackernews",
-      "title": "Inference Cooperative is AI under users' control",
+      "title": "150 Years of the Telephone",
+      "url": "https://spectrum.ieee.org/ieee-150-years-telephone"
+    },
+    {
+      "source": "hackernews",
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51053147"
+    },
+    {
+      "source": "hackernews",
+      "title": "End of an Era",
+      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era"
+    },
+    {
+      "source": "hackernews",
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Inference Cooperative",
       "url": "https://docs.inference.coop/"
+    },
+    {
+      "source": "hackernews",
+      "title": "I Built a Ruby Compiler",
+      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "url": "https://github.com/daedlock/hyperbox"
+    },
+    {
+      "source": "hackernews",
+      "title": "World's largest telescope dome perform its first half-turn",
+      "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912"
+    },
+    {
+      "source": "hackernews",
+      "title": "Post-Millennium Problem 1",
+      "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/"
+    },
+    {
+      "source": "hackernews",
+      "title": "The Teletext Museum",
+      "url": "https://teletext.mb21.co.uk/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Recreation of the EIM-1 wedding alignment incident",
+      "url": "https://heartofthelake.art/"
     },
     {
       "source": "hackernews",
@@ -21,53 +71,18 @@
     },
     {
       "source": "hackernews",
-      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-      "url": "https://news.ycombinator.com/item?id=51050528"
+      "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+      "url": "https://github.com/italianconcerto/roguelm"
     },
     {
       "source": "hackernews",
-      "title": "Freenet 1.0: Freenet is a decentralized replacement for the World Wide Web",
-      "url": "https://freenet.org/about/news/freenet-1-0/"
+      "title": "A proposal for a new KDE design system",
+      "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/"
     },
     {
       "source": "hackernews",
-      "title": "KFC Japan breach exposes up to 17.45M app accounts",
-      "url": "https://japan.kfc.co.jp/news_release/8208"
-    },
-    {
-      "source": "hackernews",
-      "title": "France suspends online fine payments after ANSSI confirms compromise",
-      "url": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended"
-    },
-    {
-      "source": "hackernews",
-      "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
-      "url": "https://microsprite.com/"
-    },
-    {
-      "source": "hackernews",
-      "title": "Opus disagreed with my decisions changed my project and lied about it",
-      "url": "https://twitter.com/ky__zo/status/2136193907243286847"
-    },
-    {
-      "source": "hackernews",
-      "title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
-      "url": "https://github.com/ErikHellman/kiri/"
-    },
-    {
-      "source": "hackernews",
-      "title": "Christmas HN Edition?",
-      "url": "https://news.ycombinator.com/item?id=51050983"
-    },
-    {
-      "source": "hackernews",
-      "title": "What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4",
-      "url": "https://codewithrails.com/blog/ruby-4-1-whats-new/"
-    },
-    {
-      "source": "hackernews",
-      "title": "Chronos – Can you tell when a video was recorded from the hum in the room?",
-      "url": "https://www.tomdco.com/projects/chronos"
+      "title": "Found a backdoor on my NixOS laptop",
+      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793"
     },
     {
       "source": "hackernews",
@@ -76,34 +91,19 @@
     },
     {
       "source": "hackernews",
-      "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
-      "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0"
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528"
     },
     {
       "source": "hackernews",
-      "title": "Is Your API Latin or Mandarin?",
-      "url": "https://truelathe.com/blog/is-your-API-Latin-or-Mandarin"
+      "title": "Why does England have green belts?",
+      "url": "https://worksinprogress.co/issue/why-does-england-have-green-belts/"
     },
     {
       "source": "hackernews",
-      "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
-      "url": "https://rejigged.app/"
-    },
-    {
-      "source": "hackernews",
-      "title": "Coinbase Hack – $80M+ Stolen",
-      "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/"
-    },
-    {
-      "source": "hackernews",
-      "title": "What Makes a Quantum Programming Language?",
-      "url": "https://abhamra.com/blog/what-makes-a-quantum-pl/"
-    },
-    {
-      "source": "hackernews",
-      "title": "Ask HN: Cyberattacks and data breaches – what do you do?",
-      "url": "https://news.ycombinator.com/item?id=51050386"
+      "title": "Hy4.1 Flash",
+      "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash"
     }
   ],
-  "updated_at": "2026-12-25T18:37:36+00:00"
+  "updated_at": "2026-12-25T23:50:22+00:00"
 }
