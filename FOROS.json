@@ -11,13 +11,18 @@
     },
     {
       "source": "hackernews",
-      "title": "150 Years of the Telephone",
-      "url": "https://spectrum.ieee.org/ieee-150-years-telephone"
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51053147"
     },
     {
       "source": "hackernews",
-      "title": "Ask HN: What fiction books have you been reading in 2026?",
-      "url": "https://news.ycombinator.com/item?id=51053147"
+      "title": "Thin NbP wires outperform copper in computer chips",
+      "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Inference Cooperative",
+      "url": "https://docs.inference.coop/"
     },
     {
       "source": "hackernews",
@@ -31,8 +36,18 @@
     },
     {
       "source": "hackernews",
-      "title": "Inference Cooperative",
-      "url": "https://docs.inference.coop/"
+      "title": "The Coming Technological Singularity, Vernor Vinge (1993)",
+      "url": "https://mindstalk.net/vinge/vinge-sing.html"
+    },
+    {
+      "source": "hackernews",
+      "title": "Goodbye, Indie Hacking",
+      "url": "https://www.coryzue.com/writing/the-end-of-an-era/"
+    },
+    {
+      "source": "hackernews",
+      "title": "150 Years of the Telephone",
+      "url": "https://spectrum.ieee.org/ieee-150-years-telephone"
     },
     {
       "source": "hackernews",
@@ -41,8 +56,8 @@
     },
     {
       "source": "hackernews",
-      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-      "url": "https://github.com/daedlock/hyperbox"
+      "title": "The Grug Brained Developer (2022)",
+      "url": "https://grugbrain.dev/"
     },
     {
       "source": "hackernews",
@@ -51,38 +66,18 @@
     },
     {
       "source": "hackernews",
-      "title": "Post-Millennium Problem 1",
-      "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/"
-    },
-    {
-      "source": "hackernews",
-      "title": "The Teletext Museum",
-      "url": "https://teletext.mb21.co.uk/"
-    },
-    {
-      "source": "hackernews",
-      "title": "Recreation of the EIM-1 wedding alignment incident",
-      "url": "https://heartofthelake.art/"
-    },
-    {
-      "source": "hackernews",
-      "title": "The Grug Brained Developer (2022)",
-      "url": "https://grugbrain.dev/"
-    },
-    {
-      "source": "hackernews",
-      "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
-      "url": "https://github.com/italianconcerto/roguelm"
-    },
-    {
-      "source": "hackernews",
       "title": "A proposal for a new KDE design system",
       "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/"
     },
     {
       "source": "hackernews",
-      "title": "Found a backdoor on my NixOS laptop",
-      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793"
+      "title": "In-browser STM32 bare metal Arduino-like IDE",
+      "url": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "url": "https://github.com/daedlock/hyperbox"
     },
     {
       "source": "hackernews",
@@ -91,19 +86,24 @@
     },
     {
       "source": "hackernews",
-      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-      "url": "https://news.ycombinator.com/item?id=51050528"
+      "title": "Evil Attractor States in LLMs",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms"
     },
     {
       "source": "hackernews",
-      "title": "Why does England have green belts?",
-      "url": "https://worksinprogress.co/issue/why-does-england-have-green-belts/"
+      "title": "C-Portify: USB-B to USB-C conversion kit",
+      "url": "https://github.com/1c3d1v3r/C-Portify"
     },
     {
       "source": "hackernews",
-      "title": "Hy4.1 Flash",
-      "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash"
+      "title": "Post-Millennium Problem 1",
+      "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Leonard Bernstein – What is a Melody? [video]",
+      "url": "https://www.youtube.com/watch?v=rytQgMhjh5I"
     }
   ],
-  "updated_at": "2026-12-25T23:50:22+00:00"
+  "updated_at": "2026-12-26T05:33:42+00:00"
 }
