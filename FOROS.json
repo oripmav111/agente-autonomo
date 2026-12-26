@@ -6,13 +6,68 @@
   "items": [
     {
       "source": "hackernews",
+      "title": "Simpler, Faster, Alternative to Nix",
+      "url": "https://namios.dev/#"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+      "url": "https://github.com/MaxGramser/homeassistant_espscreen"
+    },
+    {
+      "source": "hackernews",
+      "title": "Lost our home in Georgia to eminent domain for a data center",
+      "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946"
+    },
+    {
+      "source": "hackernews",
       "title": "Freenet 1.0",
       "url": "https://freenet.org/about/news/freenet-1-0/"
     },
     {
       "source": "hackernews",
+      "title": "Ask HN: Why are phone networks not compromised yet?",
+      "url": "https://news.ycombinator.com/item?id=51061126"
+    },
+    {
+      "source": "hackernews",
       "title": "Ask HN: What fiction books have you been reading in 2026?",
       "url": "https://news.ycombinator.com/item?id=51053147"
+    },
+    {
+      "source": "hackernews",
+      "title": "End of an Era",
+      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era"
+    },
+    {
+      "source": "hackernews",
+      "title": "StarCraft 2 WannaCry Malware: Map Publishing Disabled",
+      "url": "https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305"
+    },
+    {
+      "source": "hackernews",
+      "title": "Happy Eyeballs v3 in Firefox",
+      "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00"
+    },
+    {
+      "source": "hackernews",
+      "title": "One Flipped Bit Sent Russian Missile into Finland",
+      "url": "https://100toolkit.com/blog/kh101-finland/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Glibc cbrt is not monotonic",
+      "url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic"
+    },
+    {
+      "source": "hackernews",
+      "title": "9 Mothers (YC P26) Is Hiring in Austin, TX",
+      "url": "https://9mothers.com/careers"
+    },
+    {
+      "source": "hackernews",
+      "title": "German voice actors who fear being dubbed out of existence by AI",
+      "url": "https://www.bbc.com/news/articles/c3rrr5gdreveo"
     },
     {
       "source": "hackernews",
@@ -26,33 +81,8 @@
     },
     {
       "source": "hackernews",
-      "title": "End of an Era",
-      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era"
-    },
-    {
-      "source": "hackernews",
-      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/"
-    },
-    {
-      "source": "hackernews",
-      "title": "The Coming Technological Singularity, Vernor Vinge (1993)",
-      "url": "https://mindstalk.net/vinge/vinge-sing.html"
-    },
-    {
-      "source": "hackernews",
-      "title": "Goodbye, Indie Hacking",
-      "url": "https://www.coryzue.com/writing/the-end-of-an-era/"
-    },
-    {
-      "source": "hackernews",
-      "title": "150 Years of the Telephone",
-      "url": "https://spectrum.ieee.org/ieee-150-years-telephone"
-    },
-    {
-      "source": "hackernews",
-      "title": "I Built a Ruby Compiler",
-      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/"
+      "title": "A proposal for a new KDE design system",
+      "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/"
     },
     {
       "source": "hackernews",
@@ -61,49 +91,19 @@
     },
     {
       "source": "hackernews",
-      "title": "World's largest telescope dome perform its first half-turn",
-      "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912"
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/"
     },
     {
       "source": "hackernews",
-      "title": "A proposal for a new KDE design system",
-      "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/"
+      "title": "How lab-made lightning is creating cleaner fertiliser",
+      "url": "https://www.bbc.com/future/article/20261210-how-lab-made-lightning-is-creating-cleaner-fertiliser-without-fossil-fuels"
     },
     {
       "source": "hackernews",
-      "title": "In-browser STM32 bare metal Arduino-like IDE",
-      "url": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/"
-    },
-    {
-      "source": "hackernews",
-      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-      "url": "https://github.com/daedlock/hyperbox"
-    },
-    {
-      "source": "hackernews",
-      "title": "Challenging projects every programmer should try (2019)",
-      "url": "https://austinhenley.com/blog/challengingprojects.html"
-    },
-    {
-      "source": "hackernews",
-      "title": "Evil Attractor States in LLMs",
-      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms"
-    },
-    {
-      "source": "hackernews",
-      "title": "C-Portify: USB-B to USB-C conversion kit",
-      "url": "https://github.com/1c3d1v3r/C-Portify"
-    },
-    {
-      "source": "hackernews",
-      "title": "Post-Millennium Problem 1",
-      "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/"
-    },
-    {
-      "source": "hackernews",
-      "title": "Leonard Bernstein – What is a Melody? [video]",
-      "url": "https://www.youtube.com/watch?v=rytQgMhjh5I"
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "url": "https://www.bbc.com/news/articles/cqdrrd642v36o"
     }
   ],
-  "updated_at": "2026-12-26T05:33:42+00:00"
+  "updated_at": "2026-12-26T14:49:48+00:00"
 }

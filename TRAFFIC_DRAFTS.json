@@ -46,6 +46,12 @@
       "channel": "social-borrador",
       "published": false,
       "status": "PENDIENTE_APROBACION",
+      "title": "9 Mothers (YC P26) Is Hiring in Austin, TX"
+    },
+    {
+      "channel": "social-borrador",
+      "published": false,
+      "status": "PENDIENTE_APROBACION",
       "title": "A 17 year old macOS bug"
     },
     {
@@ -53,12 +59,6 @@
       "published": false,
       "status": "PENDIENTE_APROBACION",
       "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point"
-    },
-    {
-      "channel": "social-borrador",
-      "published": false,
-      "status": "PENDIENTE_APROBACION",
-      "title": "A Language Model Built by Hand"
     }
   ]
 }
