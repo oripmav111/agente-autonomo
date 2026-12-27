@@ -11,8 +11,18 @@
     },
     {
       "source": "hackernews",
-      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
-      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial"
+      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Meta-Review Identifies What Works and What Doesn't, to Reduce Crime and Violence",
+      "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and"
+    },
+    {
+      "source": "hackernews",
+      "title": "New Model Decay",
+      "url": "https://jeremycai.com/writing/new-model-decay"
     },
     {
       "source": "hackernews",
@@ -21,13 +31,58 @@
     },
     {
       "source": "hackernews",
-      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root"
+      "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
+      "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer"
     },
     {
       "source": "hackernews",
-      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
-      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/"
+      "title": "Show HN: An ESP32 Car Gauge",
+      "url": "https://github.com/zhengnanli/round-gauge"
+    },
+    {
+      "source": "hackernews",
+      "title": "UK Pirate Radio – Archive of British pirate radio stations",
+      "url": "https://ukpirateradio.co.uk/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b"
+    },
+    {
+      "source": "hackernews",
+      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial"
+    },
+    {
+      "source": "hackernews",
+      "title": "Dither is a programming language for creative coding",
+      "url": "https://dither-lang.netlify.app/"
+    },
+    {
+      "source": "hackernews",
+      "title": "OSAI Defense: AI You Control, Not AI That Controls You",
+      "url": "https://osaidefense.org/"
+    },
+    {
+      "source": "hackernews",
+      "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+      "url": "https://tianxingwu.github.io/pages/WorldFlow/"
+    },
+    {
+      "source": "hackernews",
+      "title": "I Used to Place Every Brick",
+      "url": "https://zacksiri.dev/posts/i-used-to-place-every-brick/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Parrot – Find tests that pass without testing anything",
+      "url": "https://github.com/ghassan-gaidi/parrot"
+    },
+    {
+      "source": "hackernews",
+      "title": "The Art of the Holzhausen",
+      "url": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html"
     },
     {
       "source": "hackernews",
@@ -36,74 +91,19 @@
     },
     {
       "source": "hackernews",
+      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Revisiting Windows NT circa April 1991",
+      "url": "https://www.pcjs.org/blog/2026/12/21/"
+    },
+    {
+      "source": "hackernews",
       "title": "Roughly Here: Finds where you are from network delay alone",
       "url": "https://roughlyhere.com/"
-    },
-    {
-      "source": "hackernews",
-      "title": "We Built the Saturn V",
-      "url": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/"
-    },
-    {
-      "source": "hackernews",
-      "title": "Simpler, Faster, Alternative to Nix",
-      "url": "https://namios.dev/#"
-    },
-    {
-      "source": "hackernews",
-      "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
-      "url": "https://github.com/bazelbuild/bazel/issues/32824"
-    },
-    {
-      "source": "hackernews",
-      "title": "Moonotype: A font that runs Lua",
-      "url": "https://moonotype.jross.dev/"
-    },
-    {
-      "source": "hackernews",
-      "title": "HORNET: High-Speed Onion Routing at the Network Layer (2016)",
-      "url": "https://arxiv.org/abs/1507.05724"
-    },
-    {
-      "source": "hackernews",
-      "title": "Logic Theorist",
-      "url": "https://en.wikipedia.org/wiki/Logic_Theorist"
-    },
-    {
-      "source": "hackernews",
-      "title": "We are investigating a security incident affecting the Gem platform",
-      "url": "https://status.gem.com"
-    },
-    {
-      "source": "hackernews",
-      "title": "Ask HN: How are you hoping to build a business in the AI era?",
-      "url": "https://news.ycombinator.com/item?id=51063812"
-    },
-    {
-      "source": "hackernews",
-      "title": "CosyAI: Cooperative Self-Hosting",
-      "url": "https://cosyai.org/cooperative-self-hosting/"
-    },
-    {
-      "source": "hackernews",
-      "title": "If using Opus 5.6, check your projects and skills with a different provider",
-      "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/"
-    },
-    {
-      "source": "hackernews",
-      "title": "My blog does not have DNSSEC any more",
-      "url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html"
-    },
-    {
-      "source": "hackernews",
-      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F"
-    },
-    {
-      "source": "hackernews",
-      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
-      "url": "https://github.com/MaxGramser/homeassistant_espscreen"
     }
   ],
-  "updated_at": "2026-12-26T20:00:22+00:00"
+  "updated_at": "2026-12-27T05:24:00+00:00"
 }
