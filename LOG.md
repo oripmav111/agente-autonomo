@@ -292,3 +292,4 @@ run-tests: falló — No se reparó tras 3 intentos. Último resultado: El promp
 - 2026-12-27T20:30:46+00:00: Tesorería: propuesta $0; ningún gasto ni proveedor pago.
 - 2026-12-27T20:30:46+00:00: Stripe: configuración preparada sin claves ni cobro automático.
 - 2026-12-27T20:30:46+00:00: Core notificación: pendiente; configura Resend para habilitar correo.
+- 2026-12-27T21:40:24+00:00: Notificación weekly bloqueada: Falta la variable de entorno RESEND_FROM_EMAIL.
