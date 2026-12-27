@@ -268,3 +268,15 @@
 run-tests: falló — No se reparó tras 3 intentos. Último resultado: El prompt debe contener entre 1 y 20.000 caracteres.
 - 2026-12-27T09:36:44+00:00: Doctor requiere revisión humana: run-tests: falló — No se reparó tras 3 intentos. Último resultado: El prompt debe contener entre 1 y 20.000 caracteres.
 - 2026-12-27T09:36:44+00:00: Doctor no pudo enviar aviso urgente: Falta la variable de entorno RESEND_FROM_EMAIL.
+- 2026-12-27T15:14:39+00:00: Foros: 20 observaciones publicas; 2 error(es).
+- 2026-12-27T15:14:40+00:00: Scoring: 0 oportunidad(es) puntuadas; 200 requieren estimaciones humanas.
+- 2026-12-27T15:14:40+00:00: SEO: sitio estático local actualizado; no publicado.
+- 2026-12-27T15:14:40+00:00: Tráfico: 10 borradores locales; publicación deshabilitada.
+- 2026-12-27T15:14:40+00:00: Leads: 0 borradores locales; ninguna propuesta enviada.
+- 2026-12-27T15:14:40+00:00: Conversión propia: cycle; sin analítica externa.
+- 2026-12-27T15:14:40+00:00: A/B: variantes locales creadas; ninguna publicación.
+- 2026-12-27T15:14:40+00:00: Cobro: activación bloqueada; no existe proveedor ni enlace.
+- 2026-12-27T15:14:40+00:00: Ingresos: 0.00 USD verificados.
+- 2026-12-27T15:14:40+00:00: Tesorería: propuesta $0; ningún gasto ni proveedor pago.
+- 2026-12-27T15:14:40+00:00: Stripe: configuración preparada sin claves ni cobro automático.
+- 2026-12-27T15:14:40+00:00: Core notificación: pendiente; configura Resend para habilitar correo.
