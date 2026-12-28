@@ -6,8 +6,38 @@
   "items": [
     {
       "source": "hackernews",
-      "title": "M4 Max on Linux: up to 2.8× the battery life",
-      "url": "https://axxzywastaken.github.io/aurora-feed/"
+      "title": "Claymation with Three.js",
+      "url": "https://github.com/fournarin/claymation"
+    },
+    {
+      "source": "hackernews",
+      "title": "Major breach of Ansible's official registry",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise"
+    },
+    {
+      "source": "hackernews",
+      "title": "OpenSSH 10.7",
+      "url": "https://www.openssh.org/releasenotes.html"
+    },
+    {
+      "source": "hackernews",
+      "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+      "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/"
+    },
+    {
+      "source": "hackernews",
+      "title": "A new A.I. find in a 1968 photo from space: The flash of a nuclear test",
+      "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html"
+    },
+    {
+      "source": "hackernews",
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211"
+    },
+    {
+      "source": "hackernews",
+      "title": "QBasically",
+      "url": "https://www.qbasically.com/"
     },
     {
       "source": "hackernews",
@@ -16,8 +46,28 @@
     },
     {
       "source": "hackernews",
-      "title": "Pulling up the ladder, locking down the future",
-      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/"
+      "title": "FastAPI now supports MCP (powered by FastMCP)",
+      "url": "https://fastapi.tiangolo.com/tutorial/mcp/"
+    },
+    {
+      "source": "hackernews",
+      "title": "M4 Max on Linux: up to 2.8× the battery life",
+      "url": "https://axxzywastaken.github.io/aurora-feed/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Outfit – Portable Ruby for Computers and Smartphones",
+      "url": "https://kerrick.blog/articles/2026/outfit-portable-ruby-for-computers-smartphones/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Geoffrey Hinton wants open weights banned",
+      "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban"
+    },
+    {
+      "source": "hackernews",
+      "title": "NetHack 5.0.1",
+      "url": "https://www.nethack.org/common/index.html"
     },
     {
       "source": "hackernews",
@@ -26,74 +76,34 @@
     },
     {
       "source": "hackernews",
-      "title": "University of Arizona Systems Down After Cybersecurity Incident",
-      "url": "https://it.arizona.edu/incident"
+      "title": "Playing chess with Astra and Fable",
+      "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/"
     },
     {
       "source": "hackernews",
-      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
-      "url": "https://status.ansible.community"
+      "title": "Joining Thinking Machines",
+      "url": "https://www.andyrdt.com/posts/joining-thinking-machines"
     },
     {
       "source": "hackernews",
-      "title": "Ask HN: What are you building in your Christmas holidays?",
-      "url": "https://news.ycombinator.com/item?id=51080177"
+      "title": "File descriptors with strings attached",
+      "url": "https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/"
     },
     {
       "source": "hackernews",
-      "title": "AI in 2050: Three obsessions and a utopia",
-      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/"
+      "title": "US launches airstrikes on Cuba",
+      "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1"
     },
     {
       "source": "hackernews",
-      "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
-      "url": "https://arxiv.org/abs/2612.32252"
+      "title": "R12288 Coordinates to Die (From the Antikythera Journal)",
+      "url": "https://coordinates.antikythera.org/"
     },
     {
       "source": "hackernews",
-      "title": "FM Radio Cartridge for Game Boy",
-      "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html"
-    },
-    {
-      "source": "hackernews",
-      "title": "My Little Software Factory",
-      "url": "https://obryant.dev/p/little-software-factory/"
-    },
-    {
-      "source": "hackernews",
-      "title": "New Collision Attacks on SHA-512",
-      "url": "https://eprint.iacr.org/2026/3595"
-    },
-    {
-      "source": "hackernews",
-      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
-      "url": "https://echo.ls/smb1-ace/"
-    },
-    {
-      "source": "hackernews",
-      "title": "The Fate of Classics",
-      "url": "https://acoup.blog/2026/12/04/collections-the-fate-of-classics/"
-    },
-    {
-      "source": "hackernews",
-      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-      "url": "https://tinyapps.org/"
-    },
-    {
-      "source": "hackernews",
-      "title": "Why people don't use RSS readers",
-      "url": "https://dynomight.net/feed-readers/"
-    },
-    {
-      "source": "hackernews",
-      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
-    },
-    {
-      "source": "hackernews",
-      "title": "Model_Citizens: 40th Chaos Communication Congress",
-      "url": "https://events.ccc.de/congress/2026/infos/startpage.html"
+      "title": "Neural nets, fluids and splats on a 1988 console [video]",
+      "url": "https://twitter.com/gandamu_ml/status/2136341459129565560"
     }
   ],
-  "updated_at": "2026-12-28T05:53:01+00:00"
+  "updated_at": "2026-12-28T18:51:45+00:00"
 }
