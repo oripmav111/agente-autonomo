@@ -4,12 +4,6 @@
       "channel": "social-borrador",
       "published": false,
       "status": "PENDIENTE_APROBACION",
-      "title": "\"I Built a Camera Lens That Works Like the Human Eye\" [video]"
-    },
-    {
-      "channel": "social-borrador",
-      "published": false,
-      "status": "PENDIENTE_APROBACION",
       "title": "'Strict liability': The legal standard states are using to try to rein in AI"
     },
     {
@@ -59,6 +53,12 @@
       "published": false,
       "status": "PENDIENTE_APROBACION",
       "title": "A 17 year old macOS bug"
+    },
+    {
+      "channel": "social-borrador",
+      "published": false,
+      "status": "PENDIENTE_APROBACION",
+      "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point"
     }
   ]
 }
