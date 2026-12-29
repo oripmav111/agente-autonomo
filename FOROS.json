@@ -11,8 +11,53 @@
     },
     {
       "source": "hackernews",
+      "title": "What will enter the public domain in 2027?",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Time to DeClaude",
+      "url": "https://de-claude.net/"
+    },
+    {
+      "source": "hackernews",
       "title": "Major breach of Ansible's official registry",
       "url": "https://lava.security/blog/ansible-galaxy-compromise"
+    },
+    {
+      "source": "hackernews",
+      "title": "The recovery of the Morris Worm's original source code, after 38 years",
+      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm"
+    },
+    {
+      "source": "hackernews",
+      "title": "The Mind of a DeepSeek Engineer",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
+    },
+    {
+      "source": "hackernews",
+      "title": "Lockfree Programming: A Mental Model",
+      "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html"
+    },
+    {
+      "source": "hackernews",
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check"
+    },
+    {
+      "source": "hackernews",
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/"
+    },
+    {
+      "source": "hackernews",
+      "title": "DOS64SMP – x86-64 DOS Extender",
+      "url": "https://github.com/TheWhiteAmbit/dos64smp"
+    },
+    {
+      "source": "hackernews",
+      "title": "Humane",
+      "url": "https://www.yanirnulman.com/humane"
     },
     {
       "source": "hackernews",
@@ -21,89 +66,44 @@
     },
     {
       "source": "hackernews",
-      "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
-      "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/"
+      "title": "Inference Cooperative",
+      "url": "https://inference.coop/"
     },
     {
       "source": "hackernews",
-      "title": "A new A.I. find in a 1968 photo from space: The flash of a nuclear test",
-      "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html"
+      "title": "Springer Nature websites offline for days after cyberattack",
+      "url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack"
     },
     {
       "source": "hackernews",
-      "title": "Anthropic is stealing researchers' work and banning their accounts?",
-      "url": "https://twitter.com/centendwiz/status/2137249654743941211"
+      "title": "Mosquito biting preferences at a large music festival",
+      "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875"
+    },
+    {
+      "source": "hackernews",
+      "title": "The future of electronics is European: A sovereign factory in Hamburg [video]",
+      "url": "https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg"
+    },
+    {
+      "source": "hackernews",
+      "title": "Progress in the slow removal of high memory",
+      "url": "https://lwn.net/Articles/1111617/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Stem Fission, a new music source separation model",
+      "url": "https://github.com/facebookresearch/stem-fission"
+    },
+    {
+      "source": "hackernews",
+      "title": "Old cRPGs on a Cheap Plastic Handheld",
+      "url": "https://max.engineer/miyoo-flip-crpgs"
     },
     {
       "source": "hackernews",
       "title": "QBasically",
       "url": "https://www.qbasically.com/"
-    },
-    {
-      "source": "hackernews",
-      "title": "Writing Leads to Thinking",
-      "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/"
-    },
-    {
-      "source": "hackernews",
-      "title": "FastAPI now supports MCP (powered by FastMCP)",
-      "url": "https://fastapi.tiangolo.com/tutorial/mcp/"
-    },
-    {
-      "source": "hackernews",
-      "title": "M4 Max on Linux: up to 2.8× the battery life",
-      "url": "https://axxzywastaken.github.io/aurora-feed/"
-    },
-    {
-      "source": "hackernews",
-      "title": "Show HN: Outfit – Portable Ruby for Computers and Smartphones",
-      "url": "https://kerrick.blog/articles/2026/outfit-portable-ruby-for-computers-smartphones/"
-    },
-    {
-      "source": "hackernews",
-      "title": "Geoffrey Hinton wants open weights banned",
-      "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban"
-    },
-    {
-      "source": "hackernews",
-      "title": "NetHack 5.0.1",
-      "url": "https://www.nethack.org/common/index.html"
-    },
-    {
-      "source": "hackernews",
-      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "url": "https://twitter.com/addyosmani/status/2137276318526148657"
-    },
-    {
-      "source": "hackernews",
-      "title": "Playing chess with Astra and Fable",
-      "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/"
-    },
-    {
-      "source": "hackernews",
-      "title": "Joining Thinking Machines",
-      "url": "https://www.andyrdt.com/posts/joining-thinking-machines"
-    },
-    {
-      "source": "hackernews",
-      "title": "File descriptors with strings attached",
-      "url": "https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/"
-    },
-    {
-      "source": "hackernews",
-      "title": "US launches airstrikes on Cuba",
-      "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1"
-    },
-    {
-      "source": "hackernews",
-      "title": "R12288 Coordinates to Die (From the Antikythera Journal)",
-      "url": "https://coordinates.antikythera.org/"
-    },
-    {
-      "source": "hackernews",
-      "title": "Neural nets, fluids and splats on a 1988 console [video]",
-      "url": "https://twitter.com/gandamu_ml/status/2136341459129565560"
     }
   ],
-  "updated_at": "2026-12-28T18:51:45+00:00"
+  "updated_at": "2026-12-29T02:52:41+00:00"
 }
