@@ -6,104 +6,104 @@
   "items": [
     {
       "source": "hackernews",
-      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
     },
     {
       "source": "hackernews",
-      "title": "Those times the US military tried to shoot down the planet Venus",
-      "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html"
+      "title": "Unauthorized exfiltration from a testing environment",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
     },
     {
       "source": "hackernews",
-      "title": "Removing a fraud prevention test from Claude",
-      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+      "title": "Ask HN: Best short but information dense books?",
+      "url": "https://news.ycombinator.com/item?id=51109767"
     },
     {
       "source": "hackernews",
-      "title": "OpenRouter for Uncensored Models",
-      "url": "https://openuncensored.com"
+      "title": "Europe's Electricity, Live",
+      "url": "https://380kv.eu/"
     },
     {
       "source": "hackernews",
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9"
     },
     {
       "source": "hackernews",
-      "title": "The Mind of a DeepSeek Engineer",
-      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
+      "title": "We have forgotten that privacy is a means, not a goal [video]",
+      "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal"
     },
     {
       "source": "hackernews",
-      "title": "Claymation with Three.js",
-      "url": "https://github.com/fournarin/claymation"
+      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c"
     },
     {
       "source": "hackernews",
-      "title": "What will enter the public domain in 2027?",
-      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/"
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "url": "https://github.com/simeronAI/marlin"
     },
     {
       "source": "hackernews",
-      "title": "ReBIOS: Get legacy BIOS back on UEFI-only systems",
-      "url": "https://github.com/ReBIOS-Project/ReBIOS"
+      "title": "Small, quirky, needy: building language models from scratch [video]",
+      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch"
     },
     {
       "source": "hackernews",
-      "title": "Humane",
-      "url": "https://www.yanirnulman.com/humane"
+      "title": "EWM – Emacs Wayland Manager",
+      "url": "https://codeberg.org/ezemtsov/ewm"
     },
     {
       "source": "hackernews",
-      "title": "Major breach of Ansible's official registry",
-      "url": "https://lava.security/blog/ansible-galaxy-compromise"
+      "title": "5.4M Solar Panels",
+      "url": "https://tech.marksblogg.com/american-solar-farms-v3.html"
     },
     {
       "source": "hackernews",
-      "title": "The recovery of the Morris Worm's original source code, after 38 years",
-      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm"
+      "title": "1700 rave tapes uploaded to the Internet Archive",
+      "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html"
     },
     {
       "source": "hackernews",
-      "title": "Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work",
-      "url": "https://iamtechartist.com/medical-imaging/"
+      "title": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
+      "url": "https://melb.now/"
     },
     {
       "source": "hackernews",
-      "title": "Show HN: gpucc – An experimental fully GPU-based C compiler",
-      "url": "https://github.com/kklemon/gpucc"
+      "title": "Troomi: \"Military-grade security\" for kids, zero-grade security in practice",
+      "url": "https://pentester.ca/blog/troomi"
     },
     {
       "source": "hackernews",
-      "title": "Time to DeClaude",
-      "url": "https://de-claude.net/"
+      "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
+      "url": "https://github.com/kpdyer/dualcoll"
     },
     {
       "source": "hackernews",
-      "title": "Gratitude in the Time of Private Equity",
-      "url": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/"
+      "title": "Using Merkle trees as a final line of defense and a challenge",
+      "url": "https://blog.magnolia-ca.eu/signer/"
     },
     {
       "source": "hackernews",
-      "title": "Sinclair's Mysterious Japanese Laptop",
-      "url": "https://nemanjatrifunovic.substack.com/p/sinclairs-mysterious-japanese-laptop"
+      "title": "Discovery of auroral radio emission from the exoplanet β Pictoris b",
+      "url": "https://arxiv.org/abs/2609.16720"
     },
     {
       "source": "hackernews",
-      "title": "Check if Claude Desktop's hidden device check ran on your computer",
-      "url": "https://github.com/LayoutXML/Umber-Finch-check"
+      "title": "NTP Pool: Overserved and underserved countries",
+      "url": "https://news.ntppool.org/2026/12/country-capacity/"
     },
     {
       "source": "hackernews",
-      "title": "NetBSD: The operating system that refuses to retire",
-      "url": "https://yespress.io/netbsd"
+      "title": "Portland, OR: Why \"the city that works\" stopped working",
+      "url": "https://mitchellgiesting.substack.com/p/why-the-city-that-works-stopped-working"
     },
     {
       "source": "hackernews",
-      "title": "Milk and Cookies: An Abstract Algebra",
-      "url": "https://xorvoid.com/milk_and_cookies.html"
+      "title": "The only way that math will survive is by becoming an experimental science",
+      "url": "https://sites.math.rutgers.edu/~zeilberg/Opinion199.html"
     }
   ],
-  "updated_at": "2026-12-29T12:15:48+00:00"
+  "updated_at": "2026-12-29T22:07:14+00:00"
 }

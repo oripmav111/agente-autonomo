@@ -22,6 +22,12 @@
       "channel": "social-borrador",
       "published": false,
       "status": "PENDIENTE_APROBACION",
+      "title": "1700 rave tapes uploaded to the Internet Archive"
+    },
+    {
+      "channel": "social-borrador",
+      "published": false,
+      "status": "PENDIENTE_APROBACION",
       "title": "32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta"
     },
     {
@@ -46,19 +52,13 @@
       "channel": "social-borrador",
       "published": false,
       "status": "PENDIENTE_APROBACION",
+      "title": "5.4M Solar Panels"
+    },
+    {
+      "channel": "social-borrador",
+      "published": false,
+      "status": "PENDIENTE_APROBACION",
       "title": "500 Days and Counting: No Human or AI Has Collected Our $10k Security Bounty Yet"
-    },
-    {
-      "channel": "social-borrador",
-      "published": false,
-      "status": "PENDIENTE_APROBACION",
-      "title": "9 Mothers (YC P26) Is Hiring in Austin, TX"
-    },
-    {
-      "channel": "social-borrador",
-      "published": false,
-      "status": "PENDIENTE_APROBACION",
-      "title": "A 17 year old macOS bug"
     }
   ]
 }
