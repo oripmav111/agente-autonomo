@@ -22,6 +22,12 @@
       "channel": "social-borrador",
       "published": false,
       "status": "PENDIENTE_APROBACION",
+      "title": "32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta"
+    },
+    {
+      "channel": "social-borrador",
+      "published": false,
+      "status": "PENDIENTE_APROBACION",
       "title": "3FS: High Performance Distributed Filesystem"
     },
     {
@@ -53,12 +59,6 @@
       "published": false,
       "status": "PENDIENTE_APROBACION",
       "title": "A 17 year old macOS bug"
-    },
-    {
-      "channel": "social-borrador",
-      "published": false,
-      "status": "PENDIENTE_APROBACION",
-      "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point"
     }
   ]
 }

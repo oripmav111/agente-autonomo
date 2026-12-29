@@ -6,6 +6,36 @@
   "items": [
     {
       "source": "hackernews",
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
+    },
+    {
+      "source": "hackernews",
+      "title": "Those times the US military tried to shoot down the planet Venus",
+      "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html"
+    },
+    {
+      "source": "hackernews",
+      "title": "Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+    },
+    {
+      "source": "hackernews",
+      "title": "OpenRouter for Uncensored Models",
+      "url": "https://openuncensored.com"
+    },
+    {
+      "source": "hackernews",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+    },
+    {
+      "source": "hackernews",
+      "title": "The Mind of a DeepSeek Engineer",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
+    },
+    {
+      "source": "hackernews",
       "title": "Claymation with Three.js",
       "url": "https://github.com/fournarin/claymation"
     },
@@ -16,8 +46,13 @@
     },
     {
       "source": "hackernews",
-      "title": "Time to DeClaude",
-      "url": "https://de-claude.net/"
+      "title": "ReBIOS: Get legacy BIOS back on UEFI-only systems",
+      "url": "https://github.com/ReBIOS-Project/ReBIOS"
+    },
+    {
+      "source": "hackernews",
+      "title": "Humane",
+      "url": "https://www.yanirnulman.com/humane"
     },
     {
       "source": "hackernews",
@@ -31,13 +66,28 @@
     },
     {
       "source": "hackernews",
-      "title": "The Mind of a DeepSeek Engineer",
-      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
+      "title": "Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work",
+      "url": "https://iamtechartist.com/medical-imaging/"
     },
     {
       "source": "hackernews",
-      "title": "Lockfree Programming: A Mental Model",
-      "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html"
+      "title": "Show HN: gpucc – An experimental fully GPU-based C compiler",
+      "url": "https://github.com/kklemon/gpucc"
+    },
+    {
+      "source": "hackernews",
+      "title": "Time to DeClaude",
+      "url": "https://de-claude.net/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Gratitude in the Time of Private Equity",
+      "url": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Sinclair's Mysterious Japanese Laptop",
+      "url": "https://nemanjatrifunovic.substack.com/p/sinclairs-mysterious-japanese-laptop"
     },
     {
       "source": "hackernews",
@@ -46,64 +96,14 @@
     },
     {
       "source": "hackernews",
-      "title": "Linux man-pages are no longer maintained due to lack of funding",
-      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/"
+      "title": "NetBSD: The operating system that refuses to retire",
+      "url": "https://yespress.io/netbsd"
     },
     {
       "source": "hackernews",
-      "title": "DOS64SMP – x86-64 DOS Extender",
-      "url": "https://github.com/TheWhiteAmbit/dos64smp"
-    },
-    {
-      "source": "hackernews",
-      "title": "Humane",
-      "url": "https://www.yanirnulman.com/humane"
-    },
-    {
-      "source": "hackernews",
-      "title": "OpenSSH 10.7",
-      "url": "https://www.openssh.org/releasenotes.html"
-    },
-    {
-      "source": "hackernews",
-      "title": "Inference Cooperative",
-      "url": "https://inference.coop/"
-    },
-    {
-      "source": "hackernews",
-      "title": "Springer Nature websites offline for days after cyberattack",
-      "url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack"
-    },
-    {
-      "source": "hackernews",
-      "title": "Mosquito biting preferences at a large music festival",
-      "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875"
-    },
-    {
-      "source": "hackernews",
-      "title": "The future of electronics is European: A sovereign factory in Hamburg [video]",
-      "url": "https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg"
-    },
-    {
-      "source": "hackernews",
-      "title": "Progress in the slow removal of high memory",
-      "url": "https://lwn.net/Articles/1111617/"
-    },
-    {
-      "source": "hackernews",
-      "title": "Show HN: Stem Fission, a new music source separation model",
-      "url": "https://github.com/facebookresearch/stem-fission"
-    },
-    {
-      "source": "hackernews",
-      "title": "Old cRPGs on a Cheap Plastic Handheld",
-      "url": "https://max.engineer/miyoo-flip-crpgs"
-    },
-    {
-      "source": "hackernews",
-      "title": "QBasically",
-      "url": "https://www.qbasically.com/"
+      "title": "Milk and Cookies: An Abstract Algebra",
+      "url": "https://xorvoid.com/milk_and_cookies.html"
     }
   ],
-  "updated_at": "2026-12-29T02:52:41+00:00"
+  "updated_at": "2026-12-29T12:15:48+00:00"
 }
