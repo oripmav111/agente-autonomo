@@ -6,8 +6,38 @@
   "items": [
     {
       "source": "hackernews",
+      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+      "url": "https://news.ycombinator.com/item?id=51090202"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Websites that closed for the holidays for security reasons",
+      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+      "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color"
+    },
+    {
+      "source": "hackernews",
+      "title": "Debunking the cats vs. snakes response time myth",
+      "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/"
+    },
+    {
+      "source": "hackernews",
       "title": "A 26-year-old glibc bug that gives you root without a password",
       "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
+    },
+    {
+      "source": "hackernews",
+      "title": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
+      "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html"
+    },
+    {
+      "source": "hackernews",
+      "title": "SectorC: A C Compiler that fits in the 512 byte boot sector",
+      "url": "https://github.com/xorvoid/sectorc"
     },
     {
       "source": "hackernews",
@@ -16,78 +46,13 @@
     },
     {
       "source": "hackernews",
-      "title": "Unauthorized exfiltration from a testing environment",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+      "title": "A fast, formally verified, and trustworthy Wasm compiler",
+      "url": "https://arxiv.org/abs/2612.42643"
     },
     {
       "source": "hackernews",
-      "title": "Happy 17th Birthday to Krebsonsecurity.com",
-      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/"
-    },
-    {
-      "source": "hackernews",
-      "title": "France's National Assembly website defaced",
-      "url": "https://www.assemblee-nationale.fr/"
-    },
-    {
-      "source": "hackernews",
-      "title": "Europe's Electricity, Live",
-      "url": "https://380kv.eu/"
-    },
-    {
-      "source": "hackernews",
-      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
-      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c"
-    },
-    {
-      "source": "hackernews",
-      "title": "The next wave of software innovation will come from removing layers",
-      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers"
-    },
-    {
-      "source": "hackernews",
-      "title": "Why is everyone making the same game?",
-      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/"
-    },
-    {
-      "source": "hackernews",
-      "title": "1700 rave tapes uploaded to the Internet Archive",
-      "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html"
-    },
-    {
-      "source": "hackernews",
-      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9"
-    },
-    {
-      "source": "hackernews",
-      "title": "A £6 radar motion sensor that detects people through a closed door",
-      "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/"
-    },
-    {
-      "source": "hackernews",
-      "title": "We have forgotten that privacy is a means, not a goal [video]",
-      "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal"
-    },
-    {
-      "source": "hackernews",
-      "title": "String operations are evil",
-      "url": "https://boppreh.com/strings"
-    },
-    {
-      "source": "hackernews",
-      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "url": "https://github.com/simeronAI/marlin"
-    },
-    {
-      "source": "hackernews",
-      "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
-      "url": "https://github.com/constantterm/gln"
-    },
-    {
-      "source": "hackernews",
-      "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
-      "url": "https://john-leitch.github.io/win31.html"
+      "title": "Beating Neural Nets with Code",
+      "url": "https://trinkle23897.github.io/beating-neural-nets/"
     },
     {
       "source": "hackernews",
@@ -96,14 +61,49 @@
     },
     {
       "source": "hackernews",
-      "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-      "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026"
+      "title": "Europe's Electricity, Live",
+      "url": "https://380kv.eu/"
     },
     {
       "source": "hackernews",
-      "title": "An image diffusion model inside a font",
-      "url": "https://glyphs.maxbridgland.com/"
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/"
+    },
+    {
+      "source": "hackernews",
+      "title": "ARMing Java: digging into an obscure hardware JVM",
+      "url": "https://fractalfir.github.io/generated_html/jazelle.html"
+    },
+    {
+      "source": "hackernews",
+      "title": "1700 rave tapes from 1988-1995 uploaded to Internet Archive",
+      "url": "https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to"
+    },
+    {
+      "source": "hackernews",
+      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c"
+    },
+    {
+      "source": "hackernews",
+      "title": "'I'd rather go to prison than let anyone buy my art' Theodore Major",
+      "url": "https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master"
+    },
+    {
+      "source": "hackernews",
+      "title": "Anansi: Infinitely extensible web browser, keyboard+mouse-driven, hackable Lisp",
+      "url": "https://github.com/jjba23/anansi"
+    },
+    {
+      "source": "hackernews",
+      "title": "Ttf.wtf – Lying with Ligatures",
+      "url": "https://ttf.wtf/"
+    },
+    {
+      "source": "hackernews",
+      "title": "The next wave of software innovation will come from removing layers",
+      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers"
     }
   ],
-  "updated_at": "2026-12-30T05:55:21+00:00"
+  "updated_at": "2026-12-30T15:57:09+00:00"
 }

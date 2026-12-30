@@ -4,6 +4,18 @@
       "channel": "social-borrador",
       "published": false,
       "status": "PENDIENTE_APROBACION",
+      "title": "'I'd like to speak to a human.' In California, that will soon be a right"
+    },
+    {
+      "channel": "social-borrador",
+      "published": false,
+      "status": "PENDIENTE_APROBACION",
+      "title": "'I'd rather go to prison than let anyone buy my art' Theodore Major"
+    },
+    {
+      "channel": "social-borrador",
+      "published": false,
+      "status": "PENDIENTE_APROBACION",
       "title": "'Strict liability': The legal standard states are using to try to rein in AI"
     },
     {
@@ -17,6 +29,12 @@
       "published": false,
       "status": "PENDIENTE_APROBACION",
       "title": "150 Years of the Telephone"
+    },
+    {
+      "channel": "social-borrador",
+      "published": false,
+      "status": "PENDIENTE_APROBACION",
+      "title": "1700 rave tapes from 1988-1995 uploaded to Internet Archive"
     },
     {
       "channel": "social-borrador",
@@ -41,24 +59,6 @@
       "published": false,
       "status": "PENDIENTE_APROBACION",
       "title": "40C3 – Schedule Calendar"
-    },
-    {
-      "channel": "social-borrador",
-      "published": false,
-      "status": "PENDIENTE_APROBACION",
-      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer"
-    },
-    {
-      "channel": "social-borrador",
-      "published": false,
-      "status": "PENDIENTE_APROBACION",
-      "title": "5.4M Solar Panels"
-    },
-    {
-      "channel": "social-borrador",
-      "published": false,
-      "status": "PENDIENTE_APROBACION",
-      "title": "500 Days and Counting: No Human or AI Has Collected Our $10k Security Bounty Yet"
     }
   ]
 }
