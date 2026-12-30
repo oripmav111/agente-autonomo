@@ -1,10 +1,10 @@
 {
   "providers": {
     "openrouter": {
-      "failures": 3,
+      "failures": 4,
       "last_error": "openrouter HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"prime-intellect/intellect-4:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_",
-      "last_failed_at": "2026-12-29T10:12:11+00:00",
-      "open_until": "2026-12-29T16:12:11+00:00"
+      "last_failed_at": "2026-12-30T10:03:36+00:00",
+      "open_until": "2026-12-30T16:03:36+00:00"
     }
   }
 }
