@@ -11,13 +11,23 @@
     },
     {
       "source": "hackernews",
+      "title": "Ask HN: Best short but information dense books?",
+      "url": "https://news.ycombinator.com/item?id=51109767"
+    },
+    {
+      "source": "hackernews",
       "title": "Unauthorized exfiltration from a testing environment",
       "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
     },
     {
       "source": "hackernews",
-      "title": "Ask HN: Best short but information dense books?",
-      "url": "https://news.ycombinator.com/item?id=51109767"
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/"
+    },
+    {
+      "source": "hackernews",
+      "title": "France's National Assembly website defaced",
+      "url": "https://www.assemblee-nationale.fr/"
     },
     {
       "source": "hackernews",
@@ -26,38 +36,18 @@
     },
     {
       "source": "hackernews",
-      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9"
-    },
-    {
-      "source": "hackernews",
-      "title": "We have forgotten that privacy is a means, not a goal [video]",
-      "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal"
-    },
-    {
-      "source": "hackernews",
       "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
       "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c"
     },
     {
       "source": "hackernews",
-      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "url": "https://github.com/simeronAI/marlin"
+      "title": "The next wave of software innovation will come from removing layers",
+      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers"
     },
     {
       "source": "hackernews",
-      "title": "Small, quirky, needy: building language models from scratch [video]",
-      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch"
-    },
-    {
-      "source": "hackernews",
-      "title": "EWM – Emacs Wayland Manager",
-      "url": "https://codeberg.org/ezemtsov/ewm"
-    },
-    {
-      "source": "hackernews",
-      "title": "5.4M Solar Panels",
-      "url": "https://tech.marksblogg.com/american-solar-farms-v3.html"
+      "title": "Why is everyone making the same game?",
+      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/"
     },
     {
       "source": "hackernews",
@@ -66,44 +56,54 @@
     },
     {
       "source": "hackernews",
-      "title": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
-      "url": "https://melb.now/"
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9"
     },
     {
       "source": "hackernews",
-      "title": "Troomi: \"Military-grade security\" for kids, zero-grade security in practice",
-      "url": "https://pentester.ca/blog/troomi"
+      "title": "A £6 radar motion sensor that detects people through a closed door",
+      "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/"
     },
     {
       "source": "hackernews",
-      "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
-      "url": "https://github.com/kpdyer/dualcoll"
+      "title": "We have forgotten that privacy is a means, not a goal [video]",
+      "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal"
     },
     {
       "source": "hackernews",
-      "title": "Using Merkle trees as a final line of defense and a challenge",
-      "url": "https://blog.magnolia-ca.eu/signer/"
+      "title": "String operations are evil",
+      "url": "https://boppreh.com/strings"
     },
     {
       "source": "hackernews",
-      "title": "Discovery of auroral radio emission from the exoplanet β Pictoris b",
-      "url": "https://arxiv.org/abs/2609.16720"
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "url": "https://github.com/simeronAI/marlin"
     },
     {
       "source": "hackernews",
-      "title": "NTP Pool: Overserved and underserved countries",
-      "url": "https://news.ntppool.org/2026/12/country-capacity/"
+      "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+      "url": "https://github.com/constantterm/gln"
     },
     {
       "source": "hackernews",
-      "title": "Portland, OR: Why \"the city that works\" stopped working",
-      "url": "https://mitchellgiesting.substack.com/p/why-the-city-that-works-stopped-working"
+      "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+      "url": "https://john-leitch.github.io/win31.html"
     },
     {
       "source": "hackernews",
-      "title": "The only way that math will survive is by becoming an experimental science",
-      "url": "https://sites.math.rutgers.edu/~zeilberg/Opinion199.html"
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072"
+    },
+    {
+      "source": "hackernews",
+      "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+      "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026"
+    },
+    {
+      "source": "hackernews",
+      "title": "An image diffusion model inside a font",
+      "url": "https://glyphs.maxbridgland.com/"
     }
   ],
-  "updated_at": "2026-12-29T22:07:14+00:00"
+  "updated_at": "2026-12-30T05:55:21+00:00"
 }
