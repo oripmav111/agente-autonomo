@@ -6,104 +6,104 @@
   "items": [
     {
       "source": "hackernews",
-      "title": "Request Your Claude Data",
-      "url": "https://declauding.org/"
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
     },
     {
       "source": "hackernews",
-      "title": "NIST – Cryptographic Algorithm Transitions",
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+    },
+    {
+      "source": "hackernews",
+      "title": "\"Good Enough\" Local Inference on Mac",
+      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Niri 26.12 Released",
+      "url": "https://lwn.net/Articles/1117144/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Performance Prompts",
+      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html"
+    },
+    {
+      "source": "hackernews",
+      "title": "JD.com to train 100k engineers to run robots remotely",
+      "url": "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Tell HN: Happy New Year",
+      "url": "https://news.ycombinator.com/item?id=51130763"
+    },
+    {
+      "source": "hackernews",
+      "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+      "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Maybe We're All a Bit Liable?",
+      "url": "https://leejo.github.io/2026/12/31/liability/"
+    },
+    {
+      "source": "hackernews",
+      "title": "9,502 programming languages in one self-reproducing loop",
+      "url": "https://ghuntley.com/quine/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Titanium Cutting Boards Tested – Worst for Knife Dulling",
+      "url": "https://prudentreviews.com/titanium-stainless-steel-cutting-boards-review/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Home Assistant, beyond the light switch",
+      "url": "https://dr-knz.net/ha/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/"
+    },
+    {
+      "source": "hackernews",
+      "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
+      "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html"
+    },
+    {
+      "source": "hackernews",
+      "title": "Nice Plaintext Formats",
+      "url": "https://aartaka.me/plaintext-formats.html"
+    },
+    {
+      "source": "hackernews",
+      "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+      "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Goodbye EC-256",
+      "url": "https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256"
+    },
+    {
+      "source": "hackernews",
+      "title": "Cryptographic Algorithm Transitions",
       "url": "https://csrc.nist.gov/projects/crypto-transitions"
     },
     {
       "source": "hackernews",
-      "title": "We live in a poorly written sci-fi movie",
-      "url": "https://galshaya.com/sci-fi"
+      "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+      "url": "https://github.com/sunmodza/picgrep"
     },
     {
       "source": "hackernews",
-      "title": "Ladybird is now available for Windows",
-      "url": "https://ladybird.org/posts/windows-alpha/"
-    },
-    {
-      "source": "hackernews",
-      "title": "Computer, Please",
-      "url": "https://computerplease.dev/"
-    },
-    {
-      "source": "hackernews",
-      "title": "How LLMs work, an intuitive and visual guide",
-      "url": "https://www.jonathanlhuang.com/llms/"
-    },
-    {
-      "source": "hackernews",
-      "title": "Vegetables are now half as nutritious than 60 years ago",
-      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html"
-    },
-    {
-      "source": "hackernews",
-      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
-      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/"
-    },
-    {
-      "source": "hackernews",
-      "title": "Down the USB-C rabbit hole",
-      "url": "https://chuck.is/usb-c/"
-    },
-    {
-      "source": "hackernews",
-      "title": "Shrooms.md – recreational drugs for your agent",
-      "url": "https://github.com/xraymemory/shrooms.md"
-    },
-    {
-      "source": "hackernews",
-      "title": "BBB(3, 3) > 10 ↑↑↑ 3",
-      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html"
-    },
-    {
-      "source": "hackernews",
-      "title": "Why I love Julia",
-      "url": "https://blog.ofdisorder.de/blogs/006.html"
-    },
-    {
-      "source": "hackernews",
-      "title": "Running Windows NT on a PlayStation 2",
-      "url": "https://rgsilva.com/blog/ps2-nt/"
-    },
-    {
-      "source": "hackernews",
-      "title": "Card skimmer hiding inside an icon as an invisible 1px image",
-      "url": "https://twitter.com/Scott_Helme/status/2138230239595503641"
-    },
-    {
-      "source": "hackernews",
-      "title": "RSS is the modern web at a more sensible pace",
-      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html"
-    },
-    {
-      "source": "hackernews",
-      "title": "A lightweight and fast UDP to TCP obfuscator in Rust",
-      "url": "https://github.com/dndx/phantun"
-    },
-    {
-      "source": "hackernews",
-      "title": "What's Under VLC's Santa Hat?",
-      "url": "https://priyavr.at/blog/vlc-santa-hat/"
-    },
-    {
-      "source": "hackernews",
-      "title": "We liberated WiFi-based distance measurement on the ESP32-C3 [video]",
-      "url": "https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3"
-    },
-    {
-      "source": "hackernews",
-      "title": "ARMing Java: digging into an obscure hardware JVM",
-      "url": "https://fractalfir.github.io/generated_html/jazelle.html"
-    },
-    {
-      "source": "hackernews",
-      "title": "Rig the Slot Machine",
-      "url": "https://michaelshi.me/blog/rig-the-slot-machine"
+      "title": "ARTEX attacks and how to stop them",
+      "url": "https://stopartex.com/ttps"
     }
   ],
-  "updated_at": "2026-12-31T05:56:45+00:00"
+  "updated_at": "2026-12-31T16:14:19+00:00"
 }

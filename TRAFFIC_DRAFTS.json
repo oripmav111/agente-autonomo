@@ -4,6 +4,12 @@
       "channel": "social-borrador",
       "published": false,
       "status": "PENDIENTE_APROBACION",
+      "title": "\"Good Enough\" Local Inference on Mac"
+    },
+    {
+      "channel": "social-borrador",
+      "published": false,
+      "status": "PENDIENTE_APROBACION",
       "title": "'I'd like to speak to a human.' In California, that will soon be a right"
     },
     {
@@ -53,12 +59,6 @@
       "published": false,
       "status": "PENDIENTE_APROBACION",
       "title": "40C3 – Schedule Calendar"
-    },
-    {
-      "channel": "social-borrador",
-      "published": false,
-      "status": "PENDIENTE_APROBACION",
-      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer"
     }
   ]
 }
