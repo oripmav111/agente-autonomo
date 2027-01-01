@@ -6,13 +6,78 @@
   "items": [
     {
       "source": "hackernews",
-      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-      "url": "https://github.com/openai/codex/issues/71902"
+      "title": "TRELLIS.3",
+      "url": "https://microsoft.github.io/TRELLIS.3/"
     },
     {
       "source": "hackernews",
-      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
-      "url": "https://thelastshelf.org/"
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "url": "https://ooopsie.dev/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Fifty EPUB files of materials entering public domain incl. 1931 Joy of Cooking",
+      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/"
+    },
+    {
+      "source": "hackernews",
+      "title": "localhost has automatic subdomains",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/"
+    },
+    {
+      "source": "hackernews",
+      "title": "What if the bottleneck is software demand, not supply?",
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Tell HN: Travis CI shutting down by July 2027",
+      "url": "https://news.ycombinator.com/item?id=51150413"
+    },
+    {
+      "source": "hackernews",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "url": "https://arxiv.org/abs/2612.49265"
+    },
+    {
+      "source": "hackernews",
+      "title": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
+      "url": "https://www.heliosinc.ai/engineer"
+    },
+    {
+      "source": "hackernews",
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"
+    },
+    {
+      "source": "hackernews",
+      "title": "Fil-C's Legacy Capability Models",
+      "url": "https://fil-c.org/legacy_capability_models"
+    },
+    {
+      "source": "hackernews",
+      "title": "Chongqing on Cyberpunk 35mm",
+      "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "url": "https://news.ycombinator.com/item?id=51146328"
+    },
+    {
+      "source": "hackernews",
+      "title": "The Bell: A Muon Detecting Christmas Ornament",
+      "url": "https://github.com/idlehandsdev/the-bell"
+    },
+    {
+      "source": "hackernews",
+      "title": "Public Domain Day 2027 in Literature",
+      "url": "https://standardebooks.org/blog/public-domain-day-2027"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Big Wide – A social network built on RSS",
+      "url": "https://bigwide.net/"
     },
     {
       "source": "hackernews",
@@ -21,89 +86,24 @@
     },
     {
       "source": "hackernews",
-      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
-      "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home"
+      "title": "Ask HN: Print Magazines Worth Supporting?",
+      "url": "https://news.ycombinator.com/item?id=51149801"
+    },
+    {
+      "source": "hackernews",
+      "title": "Ophanim; or, How many angels can dance on a circuit board? (2025)",
+      "url": "https://christianmoe.com/en/blog/2025/Ophanim.html"
+    },
+    {
+      "source": "hackernews",
+      "title": "Crusader Kings III and AI Use",
+      "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/"
     },
     {
       "source": "hackernews",
       "title": "River-1-Base: 2.66T-parameter open-weight model",
       "url": "https://river.ai/river-1-base"
-    },
-    {
-      "source": "hackernews",
-      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
-      "url": "https://news.ycombinator.com/item?id=51139671"
-    },
-    {
-      "source": "hackernews",
-      "title": "Another jaguar spotted in Arizona, raising hope for species in US",
-      "url": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91"
-    },
-    {
-      "source": "hackernews",
-      "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
-      "url": "https://github.com/ianchitdas/Cadence"
-    },
-    {
-      "source": "hackernews",
-      "title": "Squid reveal a different evolutionary route to complex nervous systems",
-      "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/"
-    },
-    {
-      "source": "hackernews",
-      "title": "Bliss lies on the other side of boredom",
-      "url": "https://www.henrikkarlsson.xyz/p/boredom"
-    },
-    {
-      "source": "hackernews",
-      "title": "Optimus Gen 3 plays soccer [video]",
-      "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg"
-    },
-    {
-      "source": "hackernews",
-      "title": "\"Read Kierkegaard. And Flush.\"",
-      "url": "https://oldster.substack.com/p/read-kierkegaard-and-flush"
-    },
-    {
-      "source": "hackernews",
-      "title": "Espix: A small Unix-like operating system for the ESP32",
-      "url": "https://github.com/RoanBrand/espix"
-    },
-    {
-      "source": "hackernews",
-      "title": "Open Problems in History",
-      "url": "https://historyproblems.com/about"
-    },
-    {
-      "source": "hackernews",
-      "title": "Keeping SSH keys off my laptop",
-      "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/"
-    },
-    {
-      "source": "hackernews",
-      "title": "Grok 5",
-      "url": "https://spacexsi.com/news/grok-5"
-    },
-    {
-      "source": "hackernews",
-      "title": "The Joy of Kintsugi",
-      "url": "https://www.autodidacts.io/the-joy-of-kintsugi/"
-    },
-    {
-      "source": "hackernews",
-      "title": "Show HN: Uncraq – Put Humpty Dumpty back together with AI in the browser",
-      "url": "https://omalled.com/projects/apps/uncraq/"
-    },
-    {
-      "source": "hackernews",
-      "title": "Beating Posits at Their Own Game: Takum Arithmetic",
-      "url": "https://arxiv.org/abs/2404.18603"
-    },
-    {
-      "source": "hackernews",
-      "title": "Humans will walk on the Moon again before HS2 is finished",
-      "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished"
     }
   ],
-  "updated_at": "2027-01-01T12:29:49+00:00"
+  "updated_at": "2027-01-01T22:04:38+00:00"
 }

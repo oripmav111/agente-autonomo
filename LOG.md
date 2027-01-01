@@ -467,3 +467,15 @@ run-tests: falló — No se reparó tras 3 intentos. Último resultado: El promp
 - 2027-01-01T12:29:49+00:00: Tesorería: propuesta $0; ningún gasto ni proveedor pago.
 - 2027-01-01T12:29:49+00:00: Stripe: configuración preparada sin claves ni cobro automático.
 - 2027-01-01T12:29:50+00:00: Core notificación: pendiente; configura Resend para habilitar correo.
+- 2027-01-01T22:04:38+00:00: Foros: 20 observaciones publicas; 2 error(es).
+- 2027-01-01T22:04:38+00:00: Scoring: 0 oportunidad(es) puntuadas; 200 requieren estimaciones humanas.
+- 2027-01-01T22:04:38+00:00: SEO: sitio estático local actualizado; no publicado.
+- 2027-01-01T22:04:38+00:00: Tráfico: 10 borradores locales; publicación deshabilitada.
+- 2027-01-01T22:04:38+00:00: Leads: 0 borradores locales; ninguna propuesta enviada.
+- 2027-01-01T22:04:38+00:00: Conversión propia: cycle; sin analítica externa.
+- 2027-01-01T22:04:38+00:00: A/B: variantes locales creadas; ninguna publicación.
+- 2027-01-01T22:04:38+00:00: Cobro: activación bloqueada; no existe proveedor ni enlace.
+- 2027-01-01T22:04:38+00:00: Ingresos: 0.00 USD verificados.
+- 2027-01-01T22:04:38+00:00: Tesorería: propuesta $0; ningún gasto ni proveedor pago.
+- 2027-01-01T22:04:38+00:00: Stripe: configuración preparada sin claves ni cobro automático.
+- 2027-01-01T22:04:38+00:00: Core notificación: pendiente; configura Resend para habilitar correo.
