@@ -449,3 +449,9 @@ run-tests: falló — No se reparó tras 3 intentos. Último resultado: El promp
 - 2027-01-01T01:20:10+00:00: Tesorería: propuesta $0; ningún gasto ni proveedor pago.
 - 2027-01-01T01:20:10+00:00: Stripe: configuración preparada sin claves ni cobro automático.
 - 2027-01-01T01:20:10+00:00: Core notificación: pendiente; configura Resend para habilitar correo.
+- 2027-01-01T10:26:44+00:00: Cuota agotada en proveedor openrouter; circuito abierto.
+
+- 2027-01-01T10:26:44+00:00: Auto-reparación:
+run-tests: falló — No se reparó tras 3 intentos. Último resultado: El prompt debe contener entre 1 y 20.000 caracteres.
+- 2027-01-01T10:26:44+00:00: Doctor requiere revisión humana: run-tests: falló — No se reparó tras 3 intentos. Último resultado: El prompt debe contener entre 1 y 20.000 caracteres.
+- 2027-01-01T10:26:44+00:00: Doctor no pudo enviar aviso urgente: Falta la variable de entorno RESEND_FROM_EMAIL.
