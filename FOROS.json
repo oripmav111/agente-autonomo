@@ -6,8 +6,23 @@
   "items": [
     {
       "source": "hackernews",
-      "title": "What Do People Do All Day?",
-      "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/"
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "url": "https://github.com/openai/codex/issues/71902"
+    },
+    {
+      "source": "hackernews",
+      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "url": "https://thelastshelf.org/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+      "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/"
+    },
+    {
+      "source": "hackernews",
+      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+      "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home"
     },
     {
       "source": "hackernews",
@@ -16,18 +31,43 @@
     },
     {
       "source": "hackernews",
-      "title": "Claude Sift Beacon Evidence",
-      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
-    },
-    {
-      "source": "hackernews",
-      "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
       "url": "https://news.ycombinator.com/item?id=51139671"
     },
     {
       "source": "hackernews",
-      "title": "The $25B Eigenvector [pdf]",
-      "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf"
+      "title": "Another jaguar spotted in Arizona, raising hope for species in US",
+      "url": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
+      "url": "https://github.com/ianchitdas/Cadence"
+    },
+    {
+      "source": "hackernews",
+      "title": "Squid reveal a different evolutionary route to complex nervous systems",
+      "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Bliss lies on the other side of boredom",
+      "url": "https://www.henrikkarlsson.xyz/p/boredom"
+    },
+    {
+      "source": "hackernews",
+      "title": "Optimus Gen 3 plays soccer [video]",
+      "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg"
+    },
+    {
+      "source": "hackernews",
+      "title": "\"Read Kierkegaard. And Flush.\"",
+      "url": "https://oldster.substack.com/p/read-kierkegaard-and-flush"
+    },
+    {
+      "source": "hackernews",
+      "title": "Espix: A small Unix-like operating system for the ESP32",
+      "url": "https://github.com/RoanBrand/espix"
     },
     {
       "source": "hackernews",
@@ -36,8 +76,8 @@
     },
     {
       "source": "hackernews",
-      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions"
+      "title": "Keeping SSH keys off my laptop",
+      "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/"
     },
     {
       "source": "hackernews",
@@ -46,64 +86,24 @@
     },
     {
       "source": "hackernews",
-      "title": "Fil-C Forks",
-      "url": "https://fil-c.org/forks"
+      "title": "The Joy of Kintsugi",
+      "url": "https://www.autodidacts.io/the-joy-of-kintsugi/"
     },
     {
       "source": "hackernews",
-      "title": "Grok 5 and River-1-Base",
-      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
+      "title": "Show HN: Uncraq – Put Humpty Dumpty back together with AI in the browser",
+      "url": "https://omalled.com/projects/apps/uncraq/"
     },
     {
       "source": "hackernews",
-      "title": "Ask HN: Good Alternatives to Claude?",
-      "url": "https://news.ycombinator.com/item?id=51139409"
+      "title": "Beating Posits at Their Own Game: Takum Arithmetic",
+      "url": "https://arxiv.org/abs/2404.18603"
     },
     {
       "source": "hackernews",
-      "title": "Satoshi's miner, the PS3, and a 17-year-old memory leak",
-      "url": "https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/"
-    },
-    {
-      "source": "hackernews",
-      "title": "Plaud – Cybersecurity Incident",
-      "url": "https://security.plaud.ai/notice"
-    },
-    {
-      "source": "hackernews",
-      "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
-      "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf"
-    },
-    {
-      "source": "hackernews",
-      "title": "Wriston, Havelock, and the Return of Orality",
-      "url": "https://nealstephenson.substack.com/p/wriston-havelock-and-the-return-of"
-    },
-    {
-      "source": "hackernews",
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
-    },
-    {
-      "source": "hackernews",
-      "title": "No One Knows What's Coming",
-      "url": "https://journal.stuffwithstuff.com/2026/12/31/no-one-knows-whats-coming/"
-    },
-    {
-      "source": "hackernews",
-      "title": "Cavity-fighting kisses inspire a toothpaste made with dead bacteria",
-      "url": "https://english.elpais.com/science-tech/2026-12-29/a-womans-cavity-fighting-kisses-inspire-a-toothpaste-made-with-dead-bacteria.html"
-    },
-    {
-      "source": "hackernews",
-      "title": "Unkernel",
-      "url": "https://simonwillison.net/2026/Dec/31/unkernel/"
-    },
-    {
-      "source": "hackernews",
-      "title": "Firecracker for macOS",
-      "url": "https://github.com/exoharness/firecracker-macos"
+      "title": "Humans will walk on the Moon again before HS2 is finished",
+      "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished"
     }
   ],
-  "updated_at": "2027-01-01T01:20:10+00:00"
+  "updated_at": "2027-01-01T12:29:49+00:00"
 }

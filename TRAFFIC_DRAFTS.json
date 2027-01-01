@@ -10,6 +10,12 @@
       "channel": "social-borrador",
       "published": false,
       "status": "PENDIENTE_APROBACION",
+      "title": "\"Read Kierkegaard. And Flush.\""
+    },
+    {
+      "channel": "social-borrador",
+      "published": false,
+      "status": "PENDIENTE_APROBACION",
       "title": "'I'd like to speak to a human.' In California, that will soon be a right"
     },
     {
@@ -46,19 +52,13 @@
       "channel": "social-borrador",
       "published": false,
       "status": "PENDIENTE_APROBACION",
+      "title": "1950s television – 6 channels, live streaming"
+    },
+    {
+      "channel": "social-borrador",
+      "published": false,
+      "status": "PENDIENTE_APROBACION",
       "title": "32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta"
-    },
-    {
-      "channel": "social-borrador",
-      "published": false,
-      "status": "PENDIENTE_APROBACION",
-      "title": "3FS: High Performance Distributed Filesystem"
-    },
-    {
-      "channel": "social-borrador",
-      "published": false,
-      "status": "PENDIENTE_APROBACION",
-      "title": "40C3 – Schedule Calendar"
     }
   ]
 }
