@@ -6,8 +6,38 @@
   "items": [
     {
       "source": "hackernews",
+      "title": "CoMaps release 2026.12.27 – Indoor maps",
+      "url": "https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/"
+    },
+    {
+      "source": "hackernews",
+      "title": "3D cutaway of the USS Enterprise (NCC-1701-D)",
+      "url": "https://42-decks.vercel.app/"
+    },
+    {
+      "source": "hackernews",
       "title": "Stewart Brand has died",
       "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html"
+    },
+    {
+      "source": "hackernews",
+      "title": "Blood language: More sweat and tears than proper benchmarking",
+      "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1"
+    },
+    {
+      "source": "hackernews",
+      "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+      "url": "https://font.subf.dev/?v=8"
+    },
+    {
+      "source": "hackernews",
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014"
+    },
+    {
+      "source": "hackernews",
+      "title": "Greece becomes first EU country to ban social media for children under 15",
+      "url": "https://knews.kathimerini.com.cy/en/news/greece-becomes-first-eu-country-to-ban-social-media-for-children-under-15"
     },
     {
       "source": "hackernews",
@@ -16,8 +46,33 @@
     },
     {
       "source": "hackernews",
-      "title": "Ask HN: What tools are you using to avoid AI lock in?",
-      "url": "https://news.ycombinator.com/item?id=51147014"
+      "title": "Toronto Subway (Typeface)",
+      "url": "https://en.wikipedia.org/wiki/Toronto_Subway_(typeface)"
+    },
+    {
+      "source": "hackernews",
+      "title": "The Death of the Screen, for the Better",
+      "url": "https://vedtam.go.ro/blog/the-death-of-the-screen/"
+    },
+    {
+      "source": "hackernews",
+      "title": "I don't get the 'Weight-Space Programming' hype",
+      "url": "https://char.lt/blog/2027/01/on-weight-space-programming/"
+    },
+    {
+      "source": "hackernews",
+      "title": "Fonts Can Do What?",
+      "url": "https://techiavellian.com/fonts-can-do-what"
+    },
+    {
+      "source": "hackernews",
+      "title": "3D printing: How we print our own server parts",
+      "url": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/"
+    },
+    {
+      "source": "hackernews",
+      "title": "My 250-kilowatt home radar system",
+      "url": "https://beala.substack.com/p/my-250-kilowatt-home-radar-system"
     },
     {
       "source": "hackernews",
@@ -31,79 +86,24 @@
     },
     {
       "source": "hackernews",
-      "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
-      "url": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf"
+      "title": "Show HN: Japanese Bug Fights but it's just a signed distance field",
+      "url": "https://hellojomp.com/sdf/"
     },
     {
       "source": "hackernews",
-      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
-      "url": "https://ooopsie.dev/"
+      "title": "How many hours does it take to make a friend?",
+      "url": "https://journals.sagepub.com/doi/epub/10.1177/0265407518761225"
     },
     {
       "source": "hackernews",
-      "title": "Vim flaw allows Linux, macOS command execution when opening files",
-      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh"
-    },
-    {
-      "source": "hackernews",
-      "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
-      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/"
+      "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+      "url": "https://spacexsi.com/legal/terms-of-service"
     },
     {
       "source": "hackernews",
       "title": "What if the bottleneck is software demand, not supply?",
       "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/"
-    },
-    {
-      "source": "hackernews",
-      "title": "Detecting speech without AI in just 18 KiB of C",
-      "url": "https://arxiv.org/abs/2612.49265"
-    },
-    {
-      "source": "hackernews",
-      "title": "3D printing: How we print our own server parts",
-      "url": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/"
-    },
-    {
-      "source": "hackernews",
-      "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
-      "url": "https://www.petervijeh.com/projects/iran-strike"
-    },
-    {
-      "source": "hackernews",
-      "title": "Turn your Mermaid architecture into claymotion",
-      "url": "https://suvirbhargav.github.io/claymaid/"
-    },
-    {
-      "source": "hackernews",
-      "title": "OpenAudible has been discontinued",
-      "url": "https://openaudible.org/"
-    },
-    {
-      "source": "hackernews",
-      "title": "Ask HN: What hidden gems did you ship in 2026?",
-      "url": "https://news.ycombinator.com/item?id=51144935"
-    },
-    {
-      "source": "hackernews",
-      "title": "Ask HN: What career will you switch to when AI replaces developers?",
-      "url": "https://news.ycombinator.com/item?id=51146328"
-    },
-    {
-      "source": "hackernews",
-      "title": "The frustrations of Show HN in the AI age",
-      "url": "https://timjansen.id/p/feed/post/21"
-    },
-    {
-      "source": "hackernews",
-      "title": "Is there anything left in the dream of cold fusion?",
-      "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/"
-    },
-    {
-      "source": "hackernews",
-      "title": "Tell HN: Travis CI shutting down by July 2027",
-      "url": "https://news.ycombinator.com/item?id=51150413"
     }
   ],
-  "updated_at": "2027-01-02T05:48:01+00:00"
+  "updated_at": "2027-01-02T15:14:49+00:00"
 }
